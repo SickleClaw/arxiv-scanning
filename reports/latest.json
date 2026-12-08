@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "run_id": "select-09ea15522b0c",
+  "run_id": "select-7b6b43b1fcbe",
   "title": "Personalized Weekly arXiv Reading List",
-  "generated_at": "2026-12-01T03:21:36.865398Z",
+  "generated_at": "2026-12-08T02:42:06.429744Z",
   "timezone": "America/New_York",
   "retrieval_window": {
-    "start": "2026-11-23T00:00:00Z",
-    "end": "2026-12-01T00:00:00Z"
+    "start": "2026-11-30T00:00:00Z",
+    "end": "2026-12-08T00:00:00Z"
   },
-  "records_retrieved": 23,
-  "records_after_deduplication": 15,
-  "records_ranked": 15,
-  "records_selected": 10,
+  "records_retrieved": 30,
+  "records_after_deduplication": 14,
+  "records_ranked": 14,
+  "records_selected": 8,
   "summary_mode": "offline",
   "summary_fallbacks": 0,
   "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
@@ -21,92 +21,89 @@
   "recommendations": [
     {
       "paper": {
-        "arxiv_id": "2611.33298",
-        "version": 2,
-        "title": "Spin-Wave Excitations in $\\mathrm{La_3Ni_2O_7}$: A Dynamical Mean-Field Theory and Bethe-Salpeter Equation Study",
+        "arxiv_id": "2612.07870",
+        "version": 1,
+        "title": "Holstein--Primakoff Dynamical Embedding for Finite-Temperature Response of Magnetic Quantum Materials",
         "authors": [
-          "Zhihui Luo",
-          "Zhong-Yi Xie",
-          "Cui-Qun Chen",
-          "Wéi Wú",
-          "Dao-Xin Yao"
+          "Ming Wen",
+          "Sohang Kundu"
         ],
-        "abstract": "We perform a dynamical mean-field theory (DMFT) + Bethe-Salpeter equation (BSE) study of collective spin excitations in $\\mathrm{La_3Ni_2O_7}$, using a bilayer two-orbital Kanamori-Hubbard model derived from density functional theory. Our DMFT calculations reveal a double spin-stripe ground state. On this basis, we apply the BSE to compute the lattice transverse spin susceptibility, which exhibits a damped spin-wave spectrum with a bandwidth of $\\sim$0.1 eV and a wave vector of ($π$/2, $π$/2), in good agreement with resonant inelastic x-ray scattering and inelastic neutron scattering data. We inspect the orbital-resolved bare susceptibility that provides insight into the momentum dependence of the spin-wave line shape. Further analysis of the irreducible vertex reveals notable frequency dependence in the $d_{z^2}$ orbital. Finally, we investigate the evolution of the spectrum with varying Hund's coupling and electron fillings. Our study bridges the localized and itinerant descriptions of spin excitations in $\\mathrm{La_3Ni_2O_7}$.",
-        "primary_category": "cond-mat.str-el",
+        "abstract": "Simulating quantum dynamics of interacting magnons in periodic magnetic materials poses a formidable many-body challenge, particularly at finite temperatures and in systems with complex magnetic architectures. Here, we present the Holstein--Primakoff dynamical mean-field theory (HP-DMFT) approach, a scalable quantum embedding framework that exploits the spatial locality of magnon--magnon correlations to dramatically reduce the computational cost of capturing finite-temperature spin dynamics beyond linear spin-wave theory. We demonstrate rapid and systematic convergence of magnon spectra with fragment sizes in two-dimensional ferromagnets over a broad range of temperatures. Remarkably, for 2D monolayer CrBr$_3$, we show that HP-DMFT quantitatively reproduces magnon energy shifts and linewidths measured in recent inelastic neutron scattering experiments at a negligible fraction of the computational cost of competing lattice-wide many-body treatments. Our calculations further capture the anisotropy-induced crossover from quadratic to near-cubic temperature dependence of magnon energy shifts at low temperatures, a feature that has eluded previous numerical studies. These results establish HP-DMFT as a powerful many-body platform for predictive simulations of quantum spin dynamics in complex magnetic materials.",
+        "primary_category": "physics.chem-ph",
         "categories": [
-          "cond-mat.str-el",
-          "cond-mat.supr-con"
+          "physics.chem-ph",
+          "cond-mat.str-el"
         ],
-        "published_at": "2026-11-24T19:00:22Z",
-        "updated_at": "2026-11-28T15:23:07Z",
-        "abstract_url": "https://arxiv.org/abs/2611.33298v2",
-        "pdf_url": "https://arxiv.org/pdf/2611.33298v2",
+        "published_at": "2026-12-04T17:45:08Z",
+        "updated_at": "2026-12-04T17:45:08Z",
+        "abstract_url": "https://arxiv.org/abs/2612.07870v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07870v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.18749480611567165,
-        "keyword_relevance": 0.025,
+        "semantic_relevance": 0.1584220280480837,
+        "keyword_relevance": 0.08499999999999999,
         "category_relevance": 1.0,
-        "recency": 0.7051316550925926,
+        "recency": 0.5924594907407408,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.3611358282613115,
-        "explanation": "Strongest matched profile terms: neutron scattering."
+        "final_preselection_score": 0.3517858616957118,
+        "explanation": "Strongest matched profile terms: spin dynamics, neutron scattering, linear spin-wave theory."
       },
       "summary": {
-        "one_sentence_takeaway": "The abstract reports: We perform a dynamical mean-field theory (DMFT) + Bethe-Salpeter equation (BSE) study of collective spin excitations in $\\mathrm{La_3Ni_2O_7}$, using a bilayer two-orbital Kanamori-Hubbard model derived from density functional theory.",
-        "brief_summary": "The abstract states: We perform a dynamical mean-field theory (DMFT) + Bethe-Salpeter equation (BSE) study of collective spin excitations in $\\mathrm{La_3Ni_2O_7}$, using a bilayer two-orbital Kanamori-Hubbard model derived from density functional theory. Our DMFT calculations reveal a double spin-stripe ground state. On this basis, we apply the BSE to compute the lattice transverse spin susceptibility, which exhibits a damped spin-wave spectrum with a bandwidth of $\\sim$0.1 eV and a wave vector of ($π$/2, $π$/2), in good agreement with resonant inelastic x-ray scattering and inelastic neutron scattering data. We inspect the orbital-resolved bare susceptibility that provides insight into the momentum dependence of the spin-wave line shape. Further analysis of the irreducible vertex reveals notable frequency dependence in the $d_{z^2}$ orbital. Finally, we investigate the evolution of…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through neutron scattering. Its preselection score was 0.361, so the relevance claim reflects only the available abstract and ranking signals.",
+        "one_sentence_takeaway": "The abstract reports: Simulating quantum dynamics of interacting magnons in periodic magnetic materials poses a formidable many-body challenge, particularly at finite temperatures and in systems with complex magnetic architectures.",
+        "brief_summary": "The abstract states: Simulating quantum dynamics of interacting magnons in periodic magnetic materials poses a formidable many-body challenge, particularly at finite temperatures and in systems with complex magnetic architectures. Here, we present the Holstein--Primakoff dynamical mean-field theory (HP-DMFT) approach, a scalable quantum embedding framework that exploits the spatial locality of magnon--magnon correlations to dramatically reduce the computational cost of capturing finite-temperature spin dynamics beyond linear spin-wave theory. We demonstrate rapid and systematic convergence of magnon spectra with fragment sizes in two-dimensional ferromagnets over a broad range of temperatures. Remarkably, for 2D monolayer CrBr$_3$, we show that HP-DMFT quantitatively reproduces magnon energy shifts and linewidths measured in recent inelastic neutron scattering experiments at a negligible fraction of the computational cost of competing lattice-wide many-body treatments. Our…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through neutron scattering, linear spin-wave theory, spin dynamics. Its preselection score was 0.352, so the relevance claim reflects only the available abstract and ranking signals.",
         "methods_or_systems": [
-          "neutron scattering"
+          "neutron scattering",
+          "linear spin-wave theory",
+          "spin dynamics"
         ],
         "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
         "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.72
+        "confidence": 0.845
       },
       "rank": 1,
       "recommendation_type": "direct"
     },
     {
       "paper": {
-        "arxiv_id": "2611.36877",
+        "arxiv_id": "2612.06383",
         "version": 1,
-        "title": "Boundary-controlled algebraic vorticity order in Shakti artificial spin ice",
+        "title": "Exact residual entropy of the monotile artificial spin ice and the sign of Pauling's error",
         "authors": [
-          "Chaeyeon Kim",
-          "Suhwan Yoo",
-          "Jeehoon Choi",
-          "Hee Young Kwon",
-          "Changyeon Won"
+          "Josep Batle"
         ],
-        "abstract": "In the ground states of Shakti artificial spin ice the unhappy vertices form a dimer covering, and each of them joins two perpendicular plaquettes into an L-shaped tetromino. We show that the circulation of the island moments around each tetromino, a vorticity $v=\\pm1$, is a hidden collective variable fixed by the dimer height $h$: $v=s(-1)^{\\lfloor{h/4}\\rfloor}$ with a period-4 prefactor $s$. Consequently the island coupling rule is never frustrated, $v$ is unique up to a global sign, and the total vorticity is a topological invariant set by the sample boundary. Averaged over the ground states, $v$ forms a $2\\times2$ superstructure with algebraic order whose amplitude decays as the inverse fourth root of the sample size; exact Kasteleyn calculations confirm this and suggest a closed product formula for the amplitude at the center of an Aztec-diamond sample. All vorticity patterns are projections of a single phase field set by the mean height, so the shape, size, and edge termination of a sample select which plaquettes order and with which relative signs. Straight-edged arrays behave as Aztec diamonds below a crossover temperature that decreases with their size. Half vortices are confined by strings, whereas full vortices are free, and dipolar interactions preserve the algebraic order down to a locking transition. The results provide rules for designing and reading out vorticity order in nanomagnet arrays.",
+        "abstract": "An artificial spin ice whose nanomagnets lie along the edges of the hat tiling, the tiling of the plane by the aperiodic monotile, or einstein (from the German ein Stein, 'one stone'), of Smith, Myers, Kaplan and Goodman-Strauss, has a macroscopically degenerate ground state in which one magnetic excitation is caged on every reflected tile. We show that the two vertices able to carry this excitation act together as a single not-all-equal constraint on three groups of magnets, so that the ground states are those of a zero-temperature Ising antiferromagnet on a planar network of corner-sharing triangles, with one triangle per tile and one more per reflected tile. Counting corners gives the frequency of every element of this network in the infinite tiling and, with it, a closed Pauling estimate of the entropy per magnet, $\\frac{1}{10}\\bigl[\\ln\\frac32+f\\ln6\\bigr]=0.063360$, where $f=(3-\\sqrt5)/6$ is the frequency of reflected tiles. Writing every vertex rule as a decorated star turns the number of ground states into a Kac-Ward determinant, which we evaluate exactly for patches of up to 54,289 tiles; an expansion over the supertiles of the substitution then gives the bulk entropy $0.06260(1)\\,k_B$ per magnet. Pauling's estimate is thus 1.2% too high, an error comparable in size to that for water ice but of the opposite sign. For the ice rule Pauling's count is a rigorous lower bound; we show that the same holds for not-all-equal networks in which every group of magnets has at most two legs and every loop of the high-temperature expansion is positive, and that the monotile network violates both conditions, since every reflected tile lies on two of the shortest loops and both are negative. The probability that the caged excitation occupies its doubly degenerate position is about 0.64 rather than the 2/3 of independent tiles, and its values form two separate bands across the tiling.",
         "primary_category": "cond-mat.stat-mech",
         "categories": [
           "cond-mat.stat-mech",
-          "cond-mat.mtrl-sci"
+          "cond-mat.mes-hall",
+          "cond-mat.str-el",
+          "math-ph"
         ],
-        "published_at": "2026-11-27T04:20:07Z",
-        "updated_at": "2026-11-27T04:20:07Z",
-        "abstract_url": "https://arxiv.org/abs/2611.36877v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.36877v1",
+        "published_at": "2026-12-03T13:06:37Z",
+        "updated_at": "2026-12-03T13:06:37Z",
+        "abstract_url": "https://arxiv.org/abs/2612.06383v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.06383v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.08163469066878211,
+        "semantic_relevance": 0.097527819754062,
         "keyword_relevance": 0.08571428571428572,
-        "category_relevance": 0.8,
-        "recency": 0.5225795717592593,
+        "category_relevance": 1.0,
+        "recency": 0.44328269675925924,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.29042213940544936,
+        "final_preselection_score": 0.3096443599938253,
         "explanation": "Strongest matched profile terms: spin ice."
       },
       "summary": {
-        "one_sentence_takeaway": "The abstract reports: In the ground states of Shakti artificial spin ice the unhappy vertices form a dimer covering, and each of them joins two perpendicular plaquettes into an L-shaped tetromino.",
-        "brief_summary": "The abstract states: In the ground states of Shakti artificial spin ice the unhappy vertices form a dimer covering, and each of them joins two perpendicular plaquettes into an L-shaped tetromino. We show that the circulation of the island moments around each tetromino, a vorticity $v=\\pm1$, is a hidden collective variable fixed by the dimer height $h$: $v=s(-1)^{\\lfloor{h/4}\\rfloor}$ with a period-4 prefactor $s$. Consequently the island coupling rule is never frustrated, $v$ is unique up to a global sign, and the total vorticity is a topological invariant set by the sample boundary. Averaged over the ground states, $v$ forms a $2\\times2$ superstructure with algebraic order whose amplitude decays as the inverse fourth root of the sample size; exact Kasteleyn calculations confirm this and suggest a…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through spin ice. Its preselection score was 0.290, so the relevance claim reflects only the available abstract and ranking signals.",
+        "one_sentence_takeaway": "The abstract reports: An artificial spin ice whose nanomagnets lie along the edges of the hat tiling, the tiling of the plane by the aperiodic monotile, or einstein (from the German ein Stein, 'one stone')…",
+        "brief_summary": "The abstract states: An artificial spin ice whose nanomagnets lie along the edges of the hat tiling, the tiling of the plane by the aperiodic monotile, or einstein (from the German ein Stein, 'one stone'), of Smith, Myers, Kaplan and Goodman-Strauss, has a macroscopically degenerate ground state in which one magnetic excitation is caged on every reflected tile. We show that the two vertices able to carry this excitation act together as a single not-all-equal constraint on three groups of magnets, so that the ground states are those of a zero-temperature Ising antiferromagnet on a planar network of corner-sharing triangles, with one triangle per tile and one more per reflected tile. Counting corners gives the frequency of every element of this network in the infinite…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through spin ice. Its preselection score was 0.310, so the relevance claim reflects only the available abstract and ranking signals.",
         "methods_or_systems": [
           "spin ice"
         ],
@@ -119,148 +116,41 @@
     },
     {
       "paper": {
-        "arxiv_id": "2611.33544",
+        "arxiv_id": "2612.08236",
         "version": 1,
-        "title": "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe",
+        "title": "Direct nuclear recoil and light-ion production in OpenMC",
         "authors": [
-          "Do Hoon Kiem",
-          "Parul R. Raghuvanshi",
-          "David S. Parker",
-          "Lucas Lindsay",
-          "Valentino R. Cooper",
-          "Tom Berlijn"
+          "Paul K. Romano",
+          "Ethan E. Peterson"
         ],
-        "abstract": "Metallic altermagnets are promising for spintronics, but most altermagnets are insulating. Doping can induce metallicity, but introduces chemical and magnetic disorder that is challenging to model from first principles. Here, we introduce a machine-learning approach that renormalizes first-principles calculations onto disordered spin-fermion models. The learned models accurately reproduce first-principles magnetic and electronic properties and enable predictions of millions of inequivalent long-range exchange couplings in large disordered supercells. Applied to Sb-doped MnTe, the approach shows that altermagnetism persists up to about 25\\% Sb, and reveals disorder broadening as a new factor controlling spin selectivity. More broadly, our work opens a route to combining renormalization with machine-learned Hamiltonians for strongly disordered materials.",
-        "primary_category": "cond-mat.mtrl-sci",
+        "abstract": "Radiation damage calculations require the energy spectra of primary knock-on atoms (PKAs), the nuclei recoiling from neutron reactions. These spectra are usually computed from a multigroup neutron flux and precomputed recoil matrices. We developed a capability for the OpenMC Monte Carlo code that produces recoil nuclei and light ions directly during neutron transport. The recoil is reconstructed at each collision from the sampled emitted particles by energy and momentum conservation. A nine-coefficient surrogate model based on evaporation and pre-equilibrium physics supplies light-ion distributions missing from the processed data. With OpenMC's tallies, users can compute detailed PKA spectra by reaction, nuclide, and energy. Across 56,431 comparisons with ENDF/B-VIII.1 data, mean recoil energies for elastic and inelastic neutron scattering agree within a few percent or better. Agreement is more limited for charged-particle reactions that rely on the surrogate, with mean recoil energies differing by several to more than ten percent, and for reactions emitting several particles, which are sampled without correlations. For steel in a fusion vacuum-vessel spectrum, total PKA yields from OpenMC agree with the SPECTRA-PKA code within 0.24%. For tungsten, SPECTRA-PKA overpredicts elastic and capture rates by 33% and 64% because its recoil matrices lack resonance self-shielding, which continuous-energy transport accounts for.",
+        "primary_category": "physics.comp-ph",
         "categories": [
+          "physics.comp-ph",
           "cond-mat.mtrl-sci",
-          "cond-mat.dis-nn",
-          "cond-mat.str-el"
+          "nucl-th"
         ],
-        "published_at": "2026-11-24T23:41:02Z",
-        "updated_at": "2026-11-24T23:41:02Z",
-        "abstract_url": "https://arxiv.org/abs/2611.33544v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.33544v1",
+        "published_at": "2026-12-04T19:35:07Z",
+        "updated_at": "2026-12-04T19:35:07Z",
+        "abstract_url": "https://arxiv.org/abs/2612.08236v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08236v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.10058513465684085,
-        "keyword_relevance": 0.0,
-        "category_relevance": 1.0,
-        "recency": 0.24835358796296297,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2700986693918747,
-        "explanation": "No configured positive profile terms matched."
-      },
-      "summary": {
-        "one_sentence_takeaway": "The abstract reports: Metallic altermagnets are promising for spintronics, but most altermagnets are insulating.",
-        "brief_summary": "The abstract states: Metallic altermagnets are promising for spintronics, but most altermagnets are insulating. Doping can induce metallicity, but introduces chemical and magnetic disorder that is challenging to model from first principles. Here, we introduce a machine-learning approach that renormalizes first-principles calculations onto disordered spin-fermion models. The learned models accurately reproduce first-principles magnetic and electronic properties and enable predictions of millions of inequivalent long-range exchange couplings in large disordered supercells. Applied to Sb-doped MnTe, the approach shows that altermagnetism persists up to about 25\\% Sb, and reveals disorder broadening as a new factor controlling spin selectivity. More broadly, our work opens a route to combining renormalization with machine-learned Hamiltonians for strongly disordered materials.",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through cond-mat.mtrl-sci. Its preselection score was 0.270, so the relevance claim reflects only the available abstract and ranking signals.",
-        "methods_or_systems": [
-          "cond-mat.mtrl-sci"
-        ],
-        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
-        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.55
-      },
-      "rank": 3,
-      "recommendation_type": "adjacent"
-    },
-    {
-      "paper": {
-        "arxiv_id": "2611.30395",
-        "version": 1,
-        "title": "Neutron Spin Resonance as Probe of Triplet Pair Density Waves in CeCoIn$_5$",
-        "authors": [
-          "David W. Tam",
-          "Ilaria Maccari",
-          "Stéphane Raymond",
-          "Barry Winn",
-          "Paul Steffens",
-          "Arno Hiess",
-          "Jacques Ollivier",
-          "Dariusz Jakub Gawryluk",
-          "Ekaterina Pomjakushina",
-          "Aline Ramires",
-          "Michel Kenzelmann"
-        ],
-        "abstract": "Spin resonance modes are among the most characteristic collective excitations of unconventional superconductors, yet their microscopic origin remains unresolved. Although commonly interpreted as purely magnetic excitations, this picture does not explain the rich magnetic field evolution of these modes observed in heavy-fermion superconductors. Here we combine inelastic neutron scattering and symmetry analysis to investigate the evolution of the spin resonance modes in the heavy-fermion superconductor CeCoIn$_5$ under an in-plane magnetic field. At high fields, approaching the upper critical field of the superconductor, we discover a third resonance mode with relatively high intensity. We demonstrate that the resonance branches observed experimentally can be interpreted as collective modes of the superconducting condensate involving transitions to excited superconducting states. This framework provides a unified interpretation of the field-induced splitting of the resonance, the newly observed mode at high fields, the relative neutron scattering intensities of each mode, and provides the first direct evidence that a spin resonance mode can be associated with a singlet-triplet excitation of a superconductor.",
-        "primary_category": "cond-mat.supr-con",
-        "categories": [
-          "cond-mat.supr-con",
-          "cond-mat.str-el"
-        ],
-        "published_at": "2026-11-23T09:57:27Z",
-        "updated_at": "2026-11-23T09:57:27Z",
-        "abstract_url": "https://arxiv.org/abs/2611.30395v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.30395v1",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.1358098019383786,
-        "keyword_relevance": 0.05,
-        "category_relevance": 1.0,
-        "recency": 0.05186197916666667,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.27880060878893703,
-        "explanation": "Strongest matched profile terms: neutron scattering."
-      },
-      "summary": {
-        "one_sentence_takeaway": "The abstract reports: Spin resonance modes are among the most characteristic collective excitations of unconventional superconductors, yet their microscopic origin remains unresolved.",
-        "brief_summary": "The abstract states: Spin resonance modes are among the most characteristic collective excitations of unconventional superconductors, yet their microscopic origin remains unresolved. Although commonly interpreted as purely magnetic excitations, this picture does not explain the rich magnetic field evolution of these modes observed in heavy-fermion superconductors. Here we combine inelastic neutron scattering and symmetry analysis to investigate the evolution of the spin resonance modes in the heavy-fermion superconductor CeCoIn$_5$ under an in-plane magnetic field. At high fields, approaching the upper critical field of the superconductor, we discover a third resonance mode with relatively high intensity. We demonstrate that the resonance branches observed experimentally can be interpreted as collective modes of the superconducting condensate involving transitions to excited superconducting states. This framework provides a unified interpretation…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through neutron scattering. Its preselection score was 0.279, so the relevance claim reflects only the available abstract and ranking signals.",
-        "methods_or_systems": [
-          "neutron scattering"
-        ],
-        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
-        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.825
-      },
-      "rank": 4,
-      "recommendation_type": "adjacent"
-    },
-    {
-      "paper": {
-        "arxiv_id": "2611.32739",
-        "version": 1,
-        "title": "Neutron Spectroscopy Transformed: Deuterated ZIF-8 and Machine-Learned Potentials Catch Nitrogen Threading Its Gates",
-        "authors": [
-          "Jeff Armstrong",
-          "Hamish Cavaye",
-          "Pankaj Sharma",
-          "Matthew E. Potter"
-        ],
-        "abstract": "We report a step change in what inelastic neutron scattering (INS) can reveal, by combining machine-learned interatomic potentials (MLIPs) with deliberate deuteration of the sample. INS's prowess in charting framework and guest motions within porous materials during in situ dosing has historically had one caveat: costly density-functional-theory calculations are a major bottleneck in the speed and depth of analysis. We show that rapid frontier MLIPs remove this bottleneck on both counts, keeping pace with the experiment while bringing a new level of insight. Deuterating the linkers of ZIF-8 pries apart bands that overlap in the hydrogenous framework, and we test four MLIPs against eight stages of nitrogen dosing at 77 K. On loading, a previously unobserved band appears at 270 cm^-1 and grows gradually through the dosing series. The simulations trace it to single N2 molecules threaded end-on through four-ring windows, each turning its ring of linkers and propping the window open, and unbiased dynamics catch molecules threading into the windows on their own, finding a free-energy trap that crowding stabilizes. This is the first vibrational signature of the threaded state and, crucially, its intensity directly counts the threading over the slow, macroscopic timescale of gas uptake, in situ. More broadly, the simulations explain how each framework band responds to its guests, establishing MLIP-assisted inelastic neutron scattering as a route to mechanism, not just assignment.",
-        "primary_category": "cond-mat.mtrl-sci",
-        "categories": [
-          "cond-mat.mtrl-sci",
-          "physics.chem-ph"
-        ],
-        "published_at": "2026-11-24T14:53:53Z",
-        "updated_at": "2026-11-24T14:53:53Z",
-        "abstract_url": "https://arxiv.org/abs/2611.32739v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.32739v1",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.11803670936515293,
-        "keyword_relevance": 0.05,
+        "semantic_relevance": 0.10486959450056194,
+        "keyword_relevance": 0.025,
         "category_relevance": 0.8,
-        "recency": 0.20259403935185186,
+        "recency": 0.6020066550925925,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.26587592314950403,
+        "final_preselection_score": 0.29364198303451217,
         "explanation": "Strongest matched profile terms: neutron scattering."
       },
       "summary": {
-        "one_sentence_takeaway": "The abstract reports: We report a step change in what inelastic neutron scattering (INS) can reveal, by combining machine-learned interatomic potentials (MLIPs) with deliberate deuteration of the sample.",
-        "brief_summary": "The abstract states: We report a step change in what inelastic neutron scattering (INS) can reveal, by combining machine-learned interatomic potentials (MLIPs) with deliberate deuteration of the sample. INS's prowess in charting framework and guest motions within porous materials during in situ dosing has historically had one caveat: costly density-functional-theory calculations are a major bottleneck in the speed and depth of analysis. We show that rapid frontier MLIPs remove this bottleneck on both counts, keeping pace with the experiment while bringing a new level of insight. Deuterating the linkers of ZIF-8 pries apart bands that overlap in the hydrogenous framework, and we test four MLIPs against eight stages of nitrogen dosing at 77 K. On loading, a previously unobserved band appears at 270 cm^-1 and…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through neutron scattering. Its preselection score was 0.266, so the relevance claim reflects only the available abstract and ranking signals.",
+        "one_sentence_takeaway": "The abstract reports: Radiation damage calculations require the energy spectra of primary knock-on atoms (PKAs), the nuclei recoiling from neutron reactions.",
+        "brief_summary": "The abstract states: Radiation damage calculations require the energy spectra of primary knock-on atoms (PKAs), the nuclei recoiling from neutron reactions. These spectra are usually computed from a multigroup neutron flux and precomputed recoil matrices. We developed a capability for the OpenMC Monte Carlo code that produces recoil nuclei and light ions directly during neutron transport. The recoil is reconstructed at each collision from the sampled emitted particles by energy and momentum conservation. A nine-coefficient surrogate model based on evaporation and pre-equilibrium physics supplies light-ion distributions missing from the processed data. With OpenMC's tallies, users can compute detailed PKA spectra by reaction, nuclide, and energy. Across 56,431 comparisons with ENDF/B-VIII.1 data, mean recoil energies for elastic and inelastic neutron scattering agree within a few percent…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through neutron scattering. Its preselection score was 0.294, so the relevance claim reflects only the available abstract and ranking signals.",
         "methods_or_systems": [
           "neutron scattering"
         ],
@@ -268,107 +158,186 @@
         "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
         "confidence": 0.85
       },
-      "rank": 5,
-      "recommendation_type": "adjacent"
-    },
-    {
-      "paper": {
-        "arxiv_id": "2509.10101",
-        "version": 2,
-        "title": "Intrinsic disorder in the candidate quantum spin ice Pr$_2$Zr$_2$O$_7$",
-        "authors": [
-          "T. J. Hicken",
-          "P. Meadows",
-          "D. Prabhakaran",
-          "A. Szabó",
-          "S. E. Dutton",
-          "C. Castelnovo",
-          "K. Moovendaran",
-          "T. S. Northam de la Fuente",
-          "L. Mangin-Thro",
-          "G. B. G. Stenning",
-          "M. J. Gutmann",
-          "G. Sala",
-          "M. B. Stone",
-          "P. F. Henry",
-          "S. A. Barnett",
-          "D. R. Allan",
-          "D. J. Voneshen",
-          "J. P. Goff"
-        ],
-        "abstract": "Pr$_2$Zr$_2$O$_7$ is a promising example of a quantum spin liquid, where structural disorder plays a key role in enhancing quantum mechanical effects. Here we have determined the intrinsic defect structure of Pr$_2$Zr$_2$O$_7$ using neutron and x-ray scattering techniques supported by density functional theory. Our results explain the crystal field excitations by considering the non-magnetic singlets that arise on neighbouring sites. This makes a significant contribution towards the observed broadening of pinch points in the magnetic diffuse scattering, which was previously attributed purely to quantum effects.",
-        "primary_category": "cond-mat.str-el",
-        "categories": [
-          "cond-mat.str-el"
-        ],
-        "published_at": "2025-09-12T09:51:46Z",
-        "updated_at": "2026-11-23T09:25:26Z",
-        "abstract_url": "https://arxiv.org/abs/2509.10101v2",
-        "pdf_url": "https://arxiv.org/pdf/2509.10101v2",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.13447486128405547,
-        "keyword_relevance": 0.08571428571428572,
-        "category_relevance": 1.0,
-        "recency": 0.04908275462962963,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2868505344693594,
-        "explanation": "Strongest matched profile terms: spin ice."
-      },
-      "summary": {
-        "one_sentence_takeaway": "The abstract reports: Pr$_2$Zr$_2$O$_7$ is a promising example of a quantum spin liquid, where structural disorder plays a key role in enhancing quantum mechanical effects.",
-        "brief_summary": "The abstract states: Pr$_2$Zr$_2$O$_7$ is a promising example of a quantum spin liquid, where structural disorder plays a key role in enhancing quantum mechanical effects. Here we have determined the intrinsic defect structure of Pr$_2$Zr$_2$O$_7$ using neutron and x-ray scattering techniques supported by density functional theory. Our results explain the crystal field excitations by considering the non-magnetic singlets that arise on neighbouring sites. This makes a significant contribution towards the observed broadening of pinch points in the magnetic diffuse scattering, which was previously attributed purely to quantum effects.",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through spin ice. Its preselection score was 0.287, so the relevance claim reflects only the available abstract and ranking signals.",
-        "methods_or_systems": [
-          "spin ice"
-        ],
-        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
-        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.45
-      },
-      "rank": 6,
+      "rank": 3,
       "recommendation_type": "direct"
     },
     {
       "paper": {
-        "arxiv_id": "2609.02742",
-        "version": 2,
-        "title": "An Exact Engine for Black-Hole Jets: A Self-Gravitating Einstein--Maxwell Split-Monopole Solution",
+        "arxiv_id": "2612.06521",
+        "version": 1,
+        "title": "Fractionalized Low and High Energy Excitations in Trimerized Spin-1/2 Chains",
         "authors": [
-          "Yu Wang"
+          "Snehasish Sen",
+          "Sudhansu S. Mandal"
         ],
-        "abstract": "For fifty years the Blandford--Znajek mechanism has been a mechanism and not an exact solution: force-free electrodynamics on a prescribed metric, with the jet's own field carrying no weight. Here that field gravitates. A split monopole weighs as much as a magnetic monopole, so its self-gravity is the magnetic Reissner--Nordström geometry; two copies glued across an equatorial current sheet put hole, disk and jet-driving flux into one spacetime, and force-free plasma makes a magnetosphere of it. For this idealized configuration the static solution is exact at any magnetic flux, the rotating one is exact at first order in rotation and at any flux, and extraction is treated adiabatically. Three things then follow that no test-field calculation can see. First, a steady jet is impossible. A stationary horizon cannot be heated but a slipping magnetosphere necessarily heats it, so the only stationary state is a dead one corotating with the hole, and a working jet is a black hole in decay at rates the field equations fix rather than assume. Second, flux enters the laws of black-hole mechanics as a charge, sharing one extremality budget with spin. That budget caps the jet power at $c^5/48G$, at leading order in rotation, whatever the mass. Third, the lifetime output is finite: a maximally spinning hole delivers $1-e^{1/4}/\\sqrt2=9.2\\%$ of its mass and grows its horizon area by exactly $\\sqrt e$. In the maximal flux limit the horizon's own moment of inertia vanishes with the irrational exponent $(\\sqrt{17}-1)/2$ set by the near-horizon throat, and what is left is a rotating hole whose angular momentum has passed to its own field.",
-        "primary_category": "astro-ph.HE",
+        "abstract": "In a recent paper [DOI:10.1103/ztr7-yvyb], we have reported a theoretical investigation of a trimerized spin-1/2 antiferromagnetic chain with periodic sequence of couplings $J_1$-$J_1$-$J_2$, ($J_1>J_2$), realized in Na$_2$Cu$_3$Ge$_4$O$_{12}$. We here report a similar investigation in another periodic sequence of couplings $J_2$-$J_1$-$J_2$ relevant for Cu$_3$(P$_2$O$_6$OH)$_2$ compound, perform a comparative study with the former, and calculate a few more scattering spectra having experimental consequences for both the systems. We derive a low-energy effective Hamiltonian which is found to be antiferromagnetic Heisenberg interaction in a chain of composite spin-1/2 of the lowest energy eigenstates of a trimer. These lowest energy spin-1/2 eigenstates of a trimer are different for these two sequences of trimerized chains. The low energy excitations are spinons of trimer spins a la Bethe Ansatz solution of antiferromagnetic spin-1/2 chain. The higher energy fractional excitations together with these spinons, that may be probed by inelastic neutron scattering and direct resonant inelastic x-ray scattering experiments, are also obtained by calculating dynamical spin structure factor within a self-consistent mean-field approach for the full Hamiltonian via Jordan-Wigner transformation. The magnetization as a function of applied magnetic field exhibiting a plateau at 1/3 magnetization per spin is obtained for both models, consistent with experiments. We further calculate specific heat, magnetic susceptibility, indirect resonant inelastic x-ray scattering and Raman scattering spectra that are experimentally verifiable for accessing both low and high energy excitations.",
+        "primary_category": "cond-mat.str-el",
         "categories": [
-          "astro-ph.HE",
-          "gr-qc"
+          "cond-mat.str-el"
         ],
-        "published_at": "2026-09-02T15:47:06Z",
-        "updated_at": "2026-11-26T10:30:08Z",
-        "abstract_url": "https://arxiv.org/abs/2609.02742v2",
-        "pdf_url": "https://arxiv.org/pdf/2609.02742v2",
-        "doi": "10.3724/AstroComm-20260012",
+        "published_at": "2026-12-03T20:49:08Z",
+        "updated_at": "2026-12-03T20:49:08Z",
+        "abstract_url": "https://arxiv.org/abs/2612.06521v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.06521v1",
+        "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.041350459861261776,
+        "semantic_relevance": 0.13064819641926118,
         "keyword_relevance": 0.025,
-        "category_relevance": 0.0,
-        "recency": 0.4296990740740741,
+        "category_relevance": 1.0,
+        "recency": 0.48343171296296295,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.16782761434497523,
+        "final_preselection_score": 0.3133848596849639,
+        "explanation": "Strongest matched profile terms: neutron scattering."
+      },
+      "summary": {
+        "one_sentence_takeaway": "The abstract reports: In a recent paper [DOI:10.1103/ztr7-yvyb], we have reported a theoretical investigation of a trimerized spin-1/2 antiferromagnetic chain with periodic sequence of couplings $J_1$-$J_1$-$J_2$, ($J_1>J_2$), realized in Na$_2$Cu$_3$Ge$_4$O$_{12}$.",
+        "brief_summary": "The abstract states: In a recent paper [DOI:10.1103/ztr7-yvyb], we have reported a theoretical investigation of a trimerized spin-1/2 antiferromagnetic chain with periodic sequence of couplings $J_1$-$J_1$-$J_2$, ($J_1>J_2$), realized in Na$_2$Cu$_3$Ge$_4$O$_{12}$. We here report a similar investigation in another periodic sequence of couplings $J_2$-$J_1$-$J_2$ relevant for Cu$_3$(P$_2$O$_6$OH)$_2$ compound, perform a comparative study with the former, and calculate a few more scattering spectra having experimental consequences for both the systems. We derive a low-energy effective Hamiltonian which is found to be antiferromagnetic Heisenberg interaction in a chain of composite spin-1/2 of the lowest energy eigenstates of a trimer. These lowest energy spin-1/2 eigenstates of a trimer are different for these two sequences of trimerized chains. The low energy excitations are spinons of trimer spins a la Bethe…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through neutron scattering. Its preselection score was 0.313, so the relevance claim reflects only the available abstract and ranking signals.",
+        "methods_or_systems": [
+          "neutron scattering"
+        ],
+        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
+        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
+        "confidence": 0.85
+      },
+      "rank": 4,
+      "recommendation_type": "direct"
+    },
+    {
+      "paper": {
+        "arxiv_id": "2606.11584",
+        "version": 2,
+        "title": "Chiral Magnons and Cycloidal Phonons in Altermagnetic CuF$_{2}$ Monolayer",
+        "authors": [
+          "Andrea M. León",
+          "Matías F. Torreblanca",
+          "Carmine Autieri",
+          "Jhon W. González"
+        ],
+        "abstract": "Altermagnetism offers a new platform for exploring unconventional collective excitations in compensated magnets. Yet, how magnetic order and lattice distortions influence the chirality of spin and lattice excitations remains largely unexplored. Here, using first-principles calculations and linear spin-wave theory, we investigate chiral magnons and cycloidal phonons in monolayer CuF$_2$, a two-dimensional $d$-wave altermagnet. We show that the characteristic altermagnetic magnon splitting originates from sublattice-dependent isotropic exchange couplings, while symmetric anisotropic exchange dominates the relativistic modifications of the magnon spectrum. Spin-orbit coupling further induces topologically nontrivial magnon bands with opposite Chern numbers. In the phonon sector, inversion symmetry enforces vanishing net phonon angular momentum while allowing hidden, atom-resolved contributions. Small structural distortions lift this compensation, giving rise to finite cycloidal phonon angular momentum. Remarkably, the magnonic and phononic responses exhibit directional complementarity: phonon angular momentum emerges along directions where altermagnetic magnon splitting is suppressed, and vice versa. These findings reveal distinct microscopic mechanisms governing magnon and phonon chirality in two-dimensional altermagnets.",
+        "primary_category": "cond-mat.mtrl-sci",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "cond-mat.str-el"
+        ],
+        "published_at": "2026-06-10T02:20:42Z",
+        "updated_at": "2026-12-04T01:24:37Z",
+        "abstract_url": "https://arxiv.org/abs/2606.11584v2",
+        "pdf_url": "https://arxiv.org/pdf/2606.11584v2",
+        "doi": "10.1016/j.mtphys.2026.102295",
+        "journal_reference": "Materials Today Physics, 102295 (2026)"
+      },
+      "score": {
+        "semantic_relevance": 0.10017870731736861,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.5073451967592593,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.3008149379687418,
+        "explanation": "Strongest matched profile terms: linear spin-wave theory."
+      },
+      "summary": {
+        "one_sentence_takeaway": "The abstract reports: Altermagnetism offers a new platform for exploring unconventional collective excitations in compensated magnets.",
+        "brief_summary": "The abstract states: Altermagnetism offers a new platform for exploring unconventional collective excitations in compensated magnets. Yet, how magnetic order and lattice distortions influence the chirality of spin and lattice excitations remains largely unexplored. Here, using first-principles calculations and linear spin-wave theory, we investigate chiral magnons and cycloidal phonons in monolayer CuF$_2$, a two-dimensional $d$-wave altermagnet. We show that the characteristic altermagnetic magnon splitting originates from sublattice-dependent isotropic exchange couplings, while symmetric anisotropic exchange dominates the relativistic modifications of the magnon spectrum. Spin-orbit coupling further induces topologically nontrivial magnon bands with opposite Chern numbers. In the phonon sector, inversion symmetry enforces vanishing net phonon angular momentum while allowing hidden, atom-resolved contributions. Small structural distortions lift this compensation, giving rise to finite cycloidal phonon angular momentum…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through linear spin-wave theory. Its preselection score was 0.301, so the relevance claim reflects only the available abstract and ranking signals.",
+        "methods_or_systems": [
+          "linear spin-wave theory"
+        ],
+        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
+        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
+        "confidence": 0.8
+      },
+      "rank": 5,
+      "recommendation_type": "direct"
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.07670",
+        "version": 1,
+        "title": "Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization",
+        "authors": [
+          "J. M. Romero"
+        ],
+        "abstract": "In five spacetime dimensions the axial torsion and the Hodge dual $\\hodge F$ of an Abelian field strength are both 3-forms, so they admit a linear, gauge-invariant coupling $\\frac\\lambda4\\,T\\cdot\\hodge F$: the Nieh--Yan 3-form wedged with $F$. In the resulting Einstein--Cartan model the Sciama--Kibble equation is solved uniquely by $T=α\\hodge F$, so the torsion is sourced by the dual field strength. Inverting it, $F=-α^{-1}\\hodge\\Ax$, Maxwell's equations become first-order equations for the torsion. Its exterior derivative is the electric current, which is the Nieh--Yan density, and its divergence is the magnetic current, carried by the antisymmetric Riemann--Cartan Ricci tensor. Magnetic monopoles, which are strings in 5D, are therefore torsion defects, and Dirac quantization becomes a quantization of torsion fluxes. We give an exact magnetic black string dressed with torsion. We then realize the construction in a Randall--Sundrum brane world on an interval, with constant $α$, where the monopole string ends on the branes as a point-like monopole. The connection induced on the brane is torsion-free for the photon zero mode, while the 4D Maxwell field is the antisymmetric part of the extrinsic curvature of the brane, so the 4D monopole equation is Gauss's law for that curvature. The Dirac integer is the same for the 5D bare, 5D canonical and 4D effective charges, and the torsion-flux quantization carries over to the brane. Brane currents induce only a contact axial torsion, far below experimental bounds.",
+        "primary_category": "hep-th",
+        "categories": [
+          "hep-th",
+          "gr-qc"
+        ],
+        "published_at": "2026-12-04T15:38:42Z",
+        "updated_at": "2026-12-04T15:38:42Z",
+        "abstract_url": "https://arxiv.org/abs/2612.07670v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07670v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.05833707913682917,
+        "keyword_relevance": 0.07142857142857142,
+        "category_relevance": 0.0,
+        "recency": 0.581484375,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.20225726596871602,
         "explanation": "Strongest matched profile terms: magnetic monopole."
       },
       "summary": {
-        "one_sentence_takeaway": "The abstract reports: For fifty years the Blandford--Znajek mechanism has been a mechanism and not an exact solution: force-free electrodynamics on a prescribed metric, with the jet's own field carrying no weight.",
-        "brief_summary": "The abstract states: For fifty years the Blandford--Znajek mechanism has been a mechanism and not an exact solution: force-free electrodynamics on a prescribed metric, with the jet's own field carrying no weight. Here that field gravitates. A split monopole weighs as much as a magnetic monopole, so its self-gravity is the magnetic Reissner--Nordström geometry; two copies glued across an equatorial current sheet put hole, disk and jet-driving flux into one spacetime, and force-free plasma makes a magnetosphere of it. For this idealized configuration the static solution is exact at any magnetic flux, the rotating one is exact at first order in rotation and at any flux, and extraction is treated adiabatically. Three things then follow that no test-field calculation can see. First, a steady jet…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through magnetic monopole. Its preselection score was 0.168, so the relevance claim reflects only the available abstract and ranking signals.",
+        "one_sentence_takeaway": "The abstract reports: In five spacetime dimensions the axial torsion and the Hodge dual $\\hodge F$ of an Abelian field strength are both 3-forms, so they admit a linear, gauge-invariant coupling $\\frac\\lambda4\\,T\\cdot\\hodge F$: the Nieh--Yan…",
+        "brief_summary": "The abstract states: In five spacetime dimensions the axial torsion and the Hodge dual $\\hodge F$ of an Abelian field strength are both 3-forms, so they admit a linear, gauge-invariant coupling $\\frac\\lambda4\\,T\\cdot\\hodge F$: the Nieh--Yan 3-form wedged with $F$. In the resulting Einstein--Cartan model the Sciama--Kibble equation is solved uniquely by $T=α\\hodge F$, so the torsion is sourced by the dual field strength. Inverting it, $F=-α^{-1}\\hodge\\Ax$, Maxwell's equations become first-order equations for the torsion. Its exterior derivative is the electric current, which is the Nieh--Yan density, and its divergence is the magnetic current, carried by the antisymmetric Riemann--Cartan Ricci tensor. Magnetic monopoles, which are strings in 5D, are therefore torsion defects, and Dirac quantization becomes a quantization of torsion fluxes. We give an exact magnetic…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through magnetic monopole. Its preselection score was 0.202, so the relevance claim reflects only the available abstract and ranking signals.",
         "methods_or_systems": [
           "magnetic monopole"
+        ],
+        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
+        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
+        "confidence": 0.85
+      },
+      "rank": 6,
+      "recommendation_type": "adjacent"
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06657",
+        "version": 1,
+        "title": "SNAP: a global synthesis protocol for quantum circuits",
+        "authors": [
+          "Sohan Ghosh",
+          "David Raveh",
+          "Lukasz Cincio",
+          "Isaac Kim"
+        ],
+        "abstract": "In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision. We introduce a synthesis method that can substantially reduce the cost of rotations for many applications of interest, such as state preparation and Trotterized time evolution. Instead of using the common approach where each rotation in the circuit is independently synthesized with a local error objective, we instead consider a global error objective. We build a library of \"cheap\" rotation angles which decompose into few T gates, and consider \"snapping\" a rotation angle to one of these cheap angles. The key idea is that with a global objective, we can efficiently estimate if the increased error from a SNAP can be recovered by modifying other angles in the quantum circuit. We find that the SNAP synthesis protocol gives substantial improvements for both state preparation and time evolution. Finally, we illustrate these improvements with an end-to-end resource analysis for a dynamic structure factor (DSF) calculation for a 1D XXZ chain on 80 qubits. For the largest circuit in the DSF calculations, we show that while local synthesis approaches would require 458k or 118k T gates (depending on the synthesis method), the SNAP protocol achieves the same error with 54k T gates.",
+        "primary_category": "quant-ph",
+        "categories": [
+          "quant-ph"
+        ],
+        "published_at": "2026-12-04T00:19:36Z",
+        "updated_at": "2026-12-04T00:19:36Z",
+        "abstract_url": "https://arxiv.org/abs/2612.06657v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.06657v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.013691235490730945,
+        "keyword_relevance": 0.0,
+        "category_relevance": 0.0,
+        "recency": 0.5017013888888889,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.15633119485971783,
+        "explanation": "No configured positive profile terms matched."
+      },
+      "summary": {
+        "one_sentence_takeaway": "The abstract reports: In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T.",
+        "brief_summary": "The abstract states: In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision. We introduce a synthesis method that can substantially reduce the cost of rotations for many applications of interest, such as state preparation and Trotterized time evolution. Instead of using the common approach where each rotation in the circuit is independently synthesized with a local error objective, we instead consider a global error objective. We build a library of \"cheap\" rotation angles which decompose into few T gates, and consider \"snapping\" a rotation angle to one of these cheap angles. The…",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through quant-ph. Its preselection score was 0.156, so the relevance claim reflects only the available abstract and ranking signals.",
+        "methods_or_systems": [
+          "quant-ph"
         ],
         "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
         "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
@@ -379,853 +348,747 @@
     },
     {
       "paper": {
-        "arxiv_id": "2611.34565",
+        "arxiv_id": "2612.02568",
         "version": 1,
-        "title": "Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics",
+        "title": "The Magnetic Weak Gravity Conjecture from the Gravitational Path Integral",
         "authors": [
-          "Joakim Stenborg",
-          "Davide Gambino",
-          "Björn Alling"
+          "Aidan Herderschee",
+          "Grant N. Remmen"
         ],
-        "abstract": "The region of fcc stability in Fe-rich Fe-Cr alloys, the $γ$-loop, has an anomalous shape: at low temperatures, Cr addition initially stabilizes fcc, but above 8 at.% Cr it stabilizes bcc. At high temperatures, Cr always stabilizes bcc. This behavior reflects a delicate balance between magnetic, vibrational and configurational free-energy contributions that is challenging to capture from first principles. We investigate phase stability in Fe1-xCrx (x = 0, 0.05, 0.10, 0.15) using coupled atomistic spin dynamics and ab initio molecular dynamics with thermodynamic integration. Gibbs free energy differences between fcc and bcc are calculated from 800 to 1800 K. Our calculations reproduce the experimental $γ$-loop and its compositional dependence, with near-quantitative accuracy for the $γ$-$δ$ transition. The $α$-$γ$ boundary, including its anomalous shape, is reproduced qualitatively, although transition temperatures are underestimated by approximately 200 K. Static calculations of magnetically ordered and disordered states provide an explanation: in ordered states, increasing Cr initially reduces the energetic preference for bcc over fcc, whereas in disordered states, Cr progressively stabilizes bcc at all compositions. Vibrational effects contribute to phase stability, while atomic short-range clustering at higher Cr content ($x \\geq 0.15$) may explain the observed closing of the $γ$-loop from below. The simulations reveal finite Cr moments in the paramagnetic state, whose magnitudes depend on their local magnetic environment. The results demonstrate that the anomalous $γ$-loop arises from the interplay of magnetic energetics, magnetic disorder, lattice vibrations and chemical clustering, which must be treated on equal footing to capture phase stability from first principle",
-        "primary_category": "cond-mat.mtrl-sci",
+        "abstract": "We derive the magnetic Weak Gravity Conjecture (WGC) in four-dimensional Einstein-Maxwell theory from a positivity constraint on the finite-region gravitational path integral (GPI). This constraint follows if the GPI computes ensemble moments of positive semidefinite observables, such as state norms. Alternatively, the same constraint follows from requiring two particular states prepared by the GPI to have positive norm. At weak coupling, we construct boundary conditions for which pure Einstein-Maxwell theory violates this constraint by an exponentially large factor. We show that avoiding this violation requires Einstein-Maxwell theory to break down at a scale of order $e M_{\\rm Pl}$ or below. Magnetic monopoles restore positivity only if they obey the magnetic WGC with unit charge.",
+        "primary_category": "hep-th",
         "categories": [
-          "cond-mat.mtrl-sci"
+          "hep-th",
+          "gr-qc",
+          "hep-ph"
         ],
-        "published_at": "2026-11-25T15:34:16Z",
-        "updated_at": "2026-11-25T15:34:16Z",
-        "abstract_url": "https://arxiv.org/abs/2611.34565v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.34565v1",
+        "published_at": "2026-12-01T19:00:01Z",
+        "updated_at": "2026-12-01T19:00:01Z",
+        "abstract_url": "https://arxiv.org/abs/2612.02568v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.02568v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.09858782603307623,
-        "keyword_relevance": 0.05714285714285714,
-        "category_relevance": 0.8,
-        "recency": 0.33109953703703704,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2717601897043023,
-        "explanation": "Strongest matched profile terms: spin dynamics."
-      },
-      "summary": {
-        "one_sentence_takeaway": "The abstract reports: The region of fcc stability in Fe-rich Fe-Cr alloys, the $γ$-loop, has an anomalous shape: at low temperatures, Cr addition initially stabilizes fcc, but above 8 at.% Cr it stabilizes bcc.",
-        "brief_summary": "The abstract states: The region of fcc stability in Fe-rich Fe-Cr alloys, the $γ$-loop, has an anomalous shape: at low temperatures, Cr addition initially stabilizes fcc, but above 8 at.% Cr it stabilizes bcc. At high temperatures, Cr always stabilizes bcc. This behavior reflects a delicate balance between magnetic, vibrational and configurational free-energy contributions that is challenging to capture from first principles. We investigate phase stability in Fe1-xCrx (x = 0, 0.05, 0.10, 0.15) using coupled atomistic spin dynamics and ab initio molecular dynamics with thermodynamic integration. Gibbs free energy differences between fcc and bcc are calculated from 800 to 1800 K. Our calculations reproduce the experimental $γ$-loop and its compositional dependence, with near-quantitative accuracy for the $γ$-$δ$ transition. The $α$-$γ$ boundary, including its anomalous…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through spin dynamics. Its preselection score was 0.272, so the relevance claim reflects only the available abstract and ranking signals.",
-        "methods_or_systems": [
-          "spin dynamics"
-        ],
-        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
-        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.85
-      },
-      "rank": 8,
-      "recommendation_type": "adjacent"
-    },
-    {
-      "paper": {
-        "arxiv_id": "2611.33294",
-        "version": 1,
-        "title": "Spin superfluid transport of magnons in altermagnetic insulators",
-        "authors": [
-          "Dele Li",
-          "Meng-Han Zhang",
-          "Dao-Xin Yao"
-        ],
-        "abstract": "We study the spin superfluidity for Lieb and inverse Lieb lattices in altermagnets, which enables coherent transport of spin angular momentum carried by the phase of an easy-plane Néel order. The easy-plane anisotropy supplies the $U(1)$ platform, while the nonrelativistic spin splitting generates sublattice-alternating exchange imbalance with $B_{1g}$ symmetry. Via a continuum theory and Landau-Lifshitz-Gilbert simulations, we find that the Goldstone mode becomes quadratic at the critical stability boundary. An axial phase gradient transfers phase-channel spectral weight to the gapped mode, whereas a diagonal flow leaves these signatures absent. The spin superfluid exhibits momentum-space anisotropy due to the chiral-splitting magnon dispersion, while strong fields or elevated temperatures suppress phase coherence. Accounting for the contribution of thermal magnons at the interface, we present that the critical spin flow varies with the injection angle under the altermagnetic crystal-field effects. The spin-superfluid decay length scales with the interfacial spin-mixing conductance, which can be measured by the spin Hall magnetoresistance and spin Seebeck effect. Our findings establish altermagnetic insulators, particularly $\\mathrm{La_2O_3FeMnSe_2}$, as promising platforms for low-dissipation spin transport.",
-        "primary_category": "cond-mat.mes-hall",
-        "categories": [
-          "cond-mat.mes-hall"
-        ],
-        "published_at": "2026-11-24T19:00:12Z",
-        "updated_at": "2026-11-24T19:00:12Z",
-        "abstract_url": "https://arxiv.org/abs/2611.33294v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.33294v1",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.12663481031595106,
-        "keyword_relevance": 0.014999999999999998,
-        "category_relevance": 0.5,
-        "recency": 0.22397569444444446,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.23313323408662243,
-        "explanation": "Strongest matched profile terms: spin Seebeck effect."
-      },
-      "summary": {
-        "one_sentence_takeaway": "The abstract reports: We study the spin superfluidity for Lieb and inverse Lieb lattices in altermagnets, which enables coherent transport of spin angular momentum carried by the phase of an easy-plane Néel order.",
-        "brief_summary": "The abstract states: We study the spin superfluidity for Lieb and inverse Lieb lattices in altermagnets, which enables coherent transport of spin angular momentum carried by the phase of an easy-plane Néel order. The easy-plane anisotropy supplies the $U(1)$ platform, while the nonrelativistic spin splitting generates sublattice-alternating exchange imbalance with $B_{1g}$ symmetry. Via a continuum theory and Landau-Lifshitz-Gilbert simulations, we find that the Goldstone mode becomes quadratic at the critical stability boundary. An axial phase gradient transfers phase-channel spectral weight to the gapped mode, whereas a diagonal flow leaves these signatures absent. The spin superfluid exhibits momentum-space anisotropy due to the chiral-splitting magnon dispersion, while strong fields or elevated temperatures suppress phase coherence. Accounting for the contribution of thermal magnons at the interface, we present…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through spin Seebeck effect. Its preselection score was 0.233, so the relevance claim reflects only the available abstract and ranking signals.",
-        "methods_or_systems": [
-          "spin Seebeck effect"
-        ],
-        "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
-        "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.85
-      },
-      "rank": 9,
-      "recommendation_type": "adjacent"
-    },
-    {
-      "paper": {
-        "arxiv_id": "2608.27976",
-        "version": 3,
-        "title": "A different kind of continuum limit for the three-dimensional U(1) gauge theory",
-        "authors": [
-          "Andreas Athenodorou",
-          "Claudio Bonati",
-          "Ivan Soler Calero"
-        ],
-        "abstract": "In three-dimensional compact U(1) lattice gauge theory color confinement can be understood analytically through the dynamics of magnetic monopoles. However, its continuum limit is pathological, since the ratio of the glueball masses to the square root of the string tension vanishes as the continuum limit is approached. We investigate a simple extension of the Wilson action in which the total number of lattice monopoles is coupled to an additional parameter $μ$. By tuning $β$ and $μ$ simultaneously, we identify a line of constant physics along which the ratio of the lightest glueball mass to the square root of the string tension remains constant. We further show that the same scaling is satisfied, within numerical uncertainties, by the other low-lying glueball masses considered in this work. Along this trajectory, the string tension in lattice units decreases with increasing $β$, thus suggesting that the modified lattice action may provide a regularization of three-dimensional compact U(1) gauge theory with a physically well-behaved continuum limit.",
-        "primary_category": "hep-lat",
-        "categories": [
-          "hep-lat",
-          "cond-mat.stat-mech",
-          "hep-th"
-        ],
-        "published_at": "2026-08-28T06:46:33Z",
-        "updated_at": "2026-11-28T11:06:00Z",
-        "abstract_url": "https://arxiv.org/abs/2608.27976v3",
-        "pdf_url": "https://arxiv.org/pdf/2608.27976v3",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.04047591655203818,
+        "semantic_relevance": 0.04186055191196245,
         "keyword_relevance": 0.0,
-        "category_relevance": 0.8,
-        "recency": 0.6828125,
-        "novelty": 0.5,
+        "category_relevance": 0.0,
+        "recency": 0.2239597800925926,
+        "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2164954124484172,
+        "final_preselection_score": 0.14123322636964236,
         "explanation": "No configured positive profile terms matched."
       },
       "summary": {
-        "one_sentence_takeaway": "The abstract reports: In three-dimensional compact U(1) lattice gauge theory color confinement can be understood analytically through the dynamics of magnetic monopoles.",
-        "brief_summary": "The abstract states: In three-dimensional compact U(1) lattice gauge theory color confinement can be understood analytically through the dynamics of magnetic monopoles. However, its continuum limit is pathological, since the ratio of the glueball masses to the square root of the string tension vanishes as the continuum limit is approached. We investigate a simple extension of the Wilson action in which the total number of lattice monopoles is coupled to an additional parameter $μ$. By tuning $β$ and $μ$ simultaneously, we identify a line of constant physics along which the ratio of the lightest glueball mass to the square root of the string tension remains constant. We further show that the same scaling is satisfied, within numerical uncertainties, by the other low-lying glueball masses considered…",
-        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through hep-lat. Its preselection score was 0.216, so the relevance claim reflects only the available abstract and ranking signals.",
+        "one_sentence_takeaway": "The abstract reports: We derive the magnetic Weak Gravity Conjecture (WGC) in four-dimensional Einstein-Maxwell theory from a positivity constraint on the finite-region gravitational path integral (GPI).",
+        "brief_summary": "The abstract states: We derive the magnetic Weak Gravity Conjecture (WGC) in four-dimensional Einstein-Maxwell theory from a positivity constraint on the finite-region gravitational path integral (GPI). This constraint follows if the GPI computes ensemble moments of positive semidefinite observables, such as state norms. Alternatively, the same constraint follows from requiring two particular states prepared by the GPI to have positive norm. At weak coupling, we construct boundary conditions for which pure Einstein-Maxwell theory violates this constraint by an exponentially large factor. We show that avoiding this violation requires Einstein-Maxwell theory to break down at a scale of order $e M_{\\rm Pl}$ or below. Magnetic monopoles restore positivity only if they obey the magnetic WGC with unit charge.",
+        "why_relevant": "This paper was selected because its metadata and abstract overlap with the configured profile through hep-th. Its preselection score was 0.141, so the relevance claim reflects only the available abstract and ranking signals.",
         "methods_or_systems": [
-          "hep-lat"
+          "hep-th"
         ],
         "limitations": "The abstract and metadata do not provide enough information to assess the full derivation, experimental details, figures, or robustness of the reported results.",
         "summary_basis": "Based only on the title, abstract, and arXiv metadata; the full paper was not read.",
-        "confidence": 0.805
+        "confidence": 0.57
       },
-      "rank": 10,
-      "recommendation_type": "adjacent"
+      "rank": 8,
+      "recommendation_type": "wildcard"
     }
   ],
   "near_misses": [
     {
       "paper": {
-        "arxiv_id": "2611.31548",
+        "arxiv_id": "2612.03281",
         "version": 1,
-        "title": "Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles",
+        "title": "Spin Excitons Modulated by Magnetic Orders in a Magnetic Weyl Semimetal NdAlSi",
         "authors": [
-          "Matteo Costa",
-          "Dario Fiore Mosca",
-          "Cesare Franchini",
-          "Leonid V. Pourovskii"
+          "Bo Zhang",
+          "Junbo Liao",
+          "Lihao Xia",
+          "Zhentao Huang",
+          "Yanyan Shangguan",
+          "Shufan Cheng",
+          "Hao Xu",
+          "Zihang Song",
+          "Shuai Dong",
+          "Maofeng Wu",
+          "Wei Wang",
+          "Ryoichi Kajimoto",
+          "Mitsutaka Nakamura",
+          "Song Bao",
+          "Zhao-Yang Dong",
+          "Shun-Li Yu",
+          "Jian-Xin Li",
+          "Jinsheng Wen"
         ],
-        "abstract": "The hexagonal altermagnet $α$-MnTe combines a near-room-temperature collinear order with a strongly spin-split electronic structure, yet the microscopic origin of its easy-plane anisotropy, its zone-center magnon gap and its anomalously large magnetostriction have remained unexplained. We derive the complete low-energy magnetic Hamiltonian of $α$-MnTe from first principles, combining density functional theory and dynamical mean-field theory with a force-theorem evaluation of the full anisotropic intersite exchange, single-ion terms and classical dipolar couplings. The isotropic exchange, including the altermagnetic splitting of the tenth-neighbor coupling, agrees with inelastic neutron scattering data. Contrary to the common single-ion picture, we find that the easy-plane anisotropy and the magnon gap at $Γ$ are governed by classical dipole-dipole interactions, which enhance the zone-center magnon splitting threefold leading to quantitative agreement with experiment, while the Dzyaloshinskii-Moriya term is irrelevant despite its size. The same Hamiltonian reproduces the chiral magnon splitting along antinodal directions, mirroring the electronic spin splitting, and quantitatively accounts for the giant magnetovolume coupling of $α$-MnTe through the volume dependence of superexchange.",
+        "abstract": "We report the observation of dispersive spin excitons in the rare-earth magnetic Weyl semimetal NdAlSi through comprehensive thermodynamic and inelastic neutron scattering measurements. Notably, the behavior of spin excitons is strongly modulated by magnetic order: they remain dispersive in the paramagnetic phase, shift to higher energies and broaden in the incommensurate antiferromagnetic phase, and split into distinct branches in the commensurate ferrimagnetic phase. To elucidate the microscopic origin of this evolution, we construct an effective crystal electric field (CEF)-exchange model and calculate the excitation spectra within the random-phase approximation. This framework consistently accounts for the observed excitation dispersions and mode splitting by incorporating two magnetic-order-dependent effects: an effective renormalization of the local CEF environment associated with the concomitant reconstruction of the itinerant electronic structure across the magnetic phases, and exchange-generated molecular fields that lift the Kramers degeneracy. Our findings reveal the interplay among localized 4$f$ states, itinerant electrons, and magnetic order, and establish NdAlSi as a model platform for studying collective CEF excitations in rare-earth quantum materials.",
         "primary_category": "cond-mat.str-el",
         "categories": [
           "cond-mat.str-el"
         ],
-        "published_at": "2026-11-23T20:59:03Z",
-        "updated_at": "2026-11-23T20:59:03Z",
-        "abstract_url": "https://arxiv.org/abs/2611.31548v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.31548v1",
-        "doi": null,
-        "journal_reference": null
+        "published_at": "2026-12-02T06:56:14Z",
+        "updated_at": "2026-12-02T06:56:14Z",
+        "abstract_url": "https://arxiv.org/abs/2612.03281v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.03281v1",
+        "doi": "10.1103/tpm2-778n",
+        "journal_reference": "Phys. Rev. Lett. 137, 226502 (2026)"
       },
       "score": {
-        "semantic_relevance": 0.10881512082884012,
+        "semantic_relevance": 0.1338489532989249,
         "keyword_relevance": 0.025,
         "category_relevance": 1.0,
-        "recency": 0.10929253472222222,
+        "recency": 0.2861313657407407,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2661460578452003,
+        "final_preselection_score": 0.2950951655585903,
         "explanation": "Strongest matched profile terms: neutron scattering."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2507.05618",
-        "version": 3,
-        "title": "Spin Current Generation Controlled by the Néel State in a Compensated Ferrimagnet",
+        "arxiv_id": "2612.08449",
+        "version": 1,
+        "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
         "authors": [
-          "Xin Theng Lee",
-          "Takahiro Misawa",
-          "Mamoru Matsuo",
-          "Takeo Kato"
+          "Niccolò Baldelli",
+          "Filippo Vicentini"
         ],
-        "abstract": "Compensated ferrimagnets, which break sublattice and time-reversal symmetries in the ground state, exhibit an isotropic ferromagnet-like spin splitting despite a vanishing net magnetization, in contrast to altermagnets with momentum-dependent spin splitting. We investigate how isotropic spin splitting manifests in spin transport by analyzing the spin Seebeck effect and spin pumping in a junction between a compensated ferrimagnet and a normal metal. We show that compensated ferrimagnets generate a sizable spin Seebeck signal, with a sign that can be reversed by switching between the two Néel states. Furthermore, we demonstrate that spin pumping exhibits a Néel-state-dependent resonance splitting, which is absent in conventional antiferromagnets. These results identify spin pumping as a natural readout mechanism for compensated ferrimagnets and establish them as promising magnetization-free building blocks for spintronic memory devices.",
-        "primary_category": "cond-mat.mes-hall",
+        "abstract": "We introduce a quasiparticle ansatz for Neural Quantum States that gives access to spectral functions of large two dimensional systems, constructed from a ground state expressed as a Vision Transformer with a String Bond State head. We show that by projecting the Hamiltonian onto the tangent space of a single tensor of the head of the ground state, we can compute energies and spectral weights for localized excitations from a linear eigenvalue problem. We validate the method by computing the Dynamical Structure Factor of the square lattice Heisenberg model up to $48\\times48$ sites. We perform the same calculation for the triangular lattice on systems of up to $N=1728$ spins, and argue that the magnon at the $Y_1$ point lies above the continuum edge, suggesting its decay.",
+        "primary_category": "cond-mat.str-el",
         "categories": [
-          "cond-mat.mes-hall"
+          "cond-mat.str-el",
+          "quant-ph"
         ],
-        "published_at": "2025-07-08T02:57:07Z",
-        "updated_at": "2026-11-24T03:35:00Z",
-        "abstract_url": "https://arxiv.org/abs/2507.05618v3",
-        "pdf_url": "https://arxiv.org/pdf/2507.05618v3",
-        "doi": "10.1103/52g1-n617",
-        "journal_reference": "Phys. Rev. B 114, 254408 (2026)"
-      },
-      "score": {
-        "semantic_relevance": 0.1276617557610214,
-        "keyword_relevance": 0.014999999999999998,
-        "category_relevance": 0.5,
-        "recency": 0.14366319444444445,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2255641095369041,
-        "explanation": "Strongest matched profile terms: spin Seebeck effect."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2604.26431",
-        "version": 2,
-        "title": "Dirac monopole potentials with high charges underlying nonlinear waves",
-        "authors": [
-          "Yan-Hong Qin",
-          "Jin-Peng Yang",
-          "Li-Chen Zhao"
-        ],
-        "abstract": "We investigate topological vector potentials underlying the phases of nonlinear waves by performing Dirac's magnetic monopole theory in an extended complex plane, taking into account self-steepening effects while ignoring the usual cubic nonlinearities. We uncover that the simple poles and third-order poles of the density function constitute virtual monopole fields with higher charges $\\pm3/2$ and $\\pm5/2$, respectively. These results are in sharp contrast to the previous findings, where the simple zeros of the density function yield charges $\\pm1/2$. We choose scalar and vector rogue waves as well as bright solitons to demonstrate the Dirac monopole potentials. These results confirm a series of quantized magnetic charges for virtual monopoles underlying nonlinear waves, and reveal new relations between poles of density functions and topological charges.",
-        "primary_category": "nlin.PS",
-        "categories": [
-          "nlin.PS"
-        ],
-        "published_at": "2026-04-29T08:40:42Z",
-        "updated_at": "2026-11-26T11:55:25Z",
-        "abstract_url": "https://arxiv.org/abs/2604.26431v2",
-        "pdf_url": "https://arxiv.org/pdf/2604.26431v2",
+        "published_at": "2026-12-05T00:27:11Z",
+        "updated_at": "2026-12-05T00:27:11Z",
+        "abstract_url": "https://arxiv.org/abs/2612.08449v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08449v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.05018492866380781,
-        "keyword_relevance": 0.025,
-        "category_relevance": 0.0,
-        "recency": 0.4371021412037037,
+        "semantic_relevance": 0.04349775131806746,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.6273596643518519,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.1725434320190839,
-        "explanation": "Strongest matched profile terms: magnetic monopole."
+        "final_preselection_score": 0.28730995452831554,
+        "explanation": "Strongest matched profile terms: dynamical structure factor."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2609.08378",
-        "version": 3,
-        "title": "Scalar Casimir Effect on a Two-Dimensional Sphere with a Wu--Yang Magnetic Monopole",
+        "arxiv_id": "2612.05604",
+        "version": 1,
+        "title": "Longitudinal and transverse excitations of the triangular-lattice Heisenberg antiferromagnet from the quantum to the semiclassical limit",
         "authors": [
-          "Jun-Cheng Zhang",
-          "Xiao-Yin Pan",
-          "Juhao Wu",
-          "Qing-hai Wang"
+          "I. L. Pomponio",
+          "C. J. Gazza",
+          "E. A. Ghioldi",
+          "A. E. Trumper",
+          "L. O. Manuel"
         ],
-        "abstract": "We investigate the Casimir effect of a complex scalar field on a two-dimensional sphere threaded by a fixed Wu--Yang magnetic monopole at the center. In this background the charged scalar field is a section of a nontrivial complex line bundle over $S^2$, reflecting the monopole's nontrivial topology. We solve the Klein--Gordon equation analytically and compute the Casimir energy using a generalized Abel--Plana formula for multivalued functions. We find that the monopole can reverse the sign of the Casimir pressure, turning an attractive force into a repulsive one when the monopole strength is sufficiently large. This behavior persists across a broad range of curvature couplings and suggests that Wu--Yang monopoles may provide a source of repulsive vacuum stress, with possible implications for gravitational and cosmological settings.",
-        "primary_category": "hep-th",
+        "abstract": "The excitation continua of magnetically ordered triangular-lattice Heisenberg antiferromagnets persist even for spin values larger than $S=1/2$ and have been attributed to different mechanisms, such as multimagnon processes or quasi-free spinons. Here we analyze the evolution of the dynamical structure factor of the triangular-lattice Heisenberg antiferromagnet as a function of the spin $S$ within the $1/\\mathcal{N}$-corrected Schwinger-boson theory, where magnons arise as two-spinon bound states and the continuum is made of quasi-free spinon pairs. We separate the structure factor into its purely longitudinal and purely transverse contributions with respect to the local ordered moment, and examine how the semiclassical limit is recovered as $S$ increases. The longitudinal channel exposes a portion of the spinon continuum that is progressively suppressed as the spin increases and shows no Higgs-like mode. In the transverse channels, the bound states converge to the semiclassical magnons, except near the $M$ and $K/2$ points of the Brillouin zone, where the magnon dispersion overlaps with a region of high density of free spinon pair states and splits into two branches. Using the Fierz rearrangement freedom to rewrite the interaction, we show that the high-density region can be shifted away from the magnon poles. This allows us to fit the magnetic spectrum of the nearly isotropic $S=5/2$ triangular-lattice antiferromagnet K$_2$Mn(SeO$_3$)$_2$. The Schwinger-boson theory reproduces both the magnon bands and the continuum as well as nonlinear spin-wave theory does, which raises the question of the nature of the magnetic excitations of this compound.",
+        "primary_category": "cond-mat.str-el",
         "categories": [
+          "cond-mat.str-el"
+        ],
+        "published_at": "2026-12-03T12:49:21Z",
+        "updated_at": "2026-12-03T12:49:21Z",
+        "abstract_url": "https://arxiv.org/abs/2612.05604v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.05604v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.08117591075145902,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.44178385416666666,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.2857075452548232,
+        "explanation": "Strongest matched profile terms: dynamical structure factor."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.01477",
+        "version": 1,
+        "title": "Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations",
+        "authors": [
+          "David W. Tam",
+          "Ermanno Botti",
+          "Flaviano José dos Santos",
+          "Christof Niedermayer",
+          "David Voneshen",
+          "Alexandra A. Turrini",
+          "Bertrand Roessli",
+          "Ryusuke Misawa",
+          "Tsuyoshi Kimura",
+          "Iurii Timrov",
+          "Michel Kenzelmann"
+        ],
+        "abstract": "Understanding the origin and phenomenology of ferroelectric materials remains of significant interest for technological applications such as computing, nonvolatile memory, low-power electronics, and multifunctional magnetoelectric devices. Ferroelectricity in CoCr$_2$O$_4$ is associated with a ferrimagnetic spin spiral whose large incommensurate wavevector lies outside the stability region predicted by the classical theory of spinels, pointing to a missing ingredient in the conventional description. Here, we determine the magnetic Hamiltonian of CoCr$_2$O$_4$ using density-functional theory calculations with Hubbard $U$ corrections. We compute the magnetic exchange interactions using two complementary first-principles approaches: the magnetic force theorem and total-energy differences. The resulting Heisenberg Hamiltonian is used within linear spin-wave theory to calculate the magnon dispersion, which we compare with inelastic neutron scattering measurements on a single crystal. We find that Hubbard $U$ parameters obtained from linear-response theory yield exchange interactions that are substantially underestimated compared with experiment. Agreement with the measured exchange interactions is achieved by empirically reducing the $U$ parameters, which leads to a dramatic enhancement of both the direct Cr-Cr exchange and the Co-Cr superexchange. The enhanced direct exchange gives rise to a liquid-like manifold of low-energy spin fluctuations extending along the entire antiferromagnetic zone boundary at nearly constant wavevector magnitude $|Q|$, characteristic of a spiral spin liquid. The ground-state spiral order emerges at low temperatures when the rotational degeneracy of this manifold is lifted. We establish a hierarchy of magnetic energy scales underlying the magnetoelectric behavior of CoCr$_2$O$_4$.",
+        "primary_category": "cond-mat.mtrl-sci",
+        "categories": [
+          "cond-mat.mtrl-sci"
+        ],
+        "published_at": "2026-12-01T10:20:54Z",
+        "updated_at": "2026-12-01T10:20:54Z",
+        "abstract_url": "https://arxiv.org/abs/2612.01477v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.01477v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.13998373410513215,
+        "keyword_relevance": 0.045,
+        "category_relevance": 0.8,
+        "recency": 0.17889756944444443,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.27213243729175396,
+        "explanation": "Strongest matched profile terms: neutron scattering, linear spin-wave theory."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.02398",
+        "version": 1,
+        "title": "Integrable Halperin fractional quantum Hall edges beyond free theory",
+        "authors": [
+          "Zihan Zhou",
+          "Chen Bai",
+          "Yuqi Li",
+          "Biao Lian",
+          "Xiao Wang"
+        ],
+        "abstract": "We reveal the integrability of the interacting chiral edge field theories of two families of Halperin fractional quantum Hall states, which can be mapped to an affine Gaudin field theory. This establishes the first intrinsically interacting integrable theory of chiral topological edge states that is scaling invariant but not a conformal field theory. We prove the existence of infinitely many mutually commuting local conserved charges, and construct an algebraic Bethe ansatz solution for the field theory. Using Bethe ansatz, we further derive the dynamical structure factor for the charge density response, which is related to the bulk topological order via a sum rule. In the infinitely long edge limit, the structure factor admits an analytical expression as a function of the energy-to-momentum ratio, which is nonzero only in a finite interval of velocities. Using the $ν=4/3$ fractional quantum Hall edge as a benchmark, we numerically verified the machine-precision agreement between the conformal-basis exact diagonalization and the Bethe ansatz. We further show that the Bethe ansatz allows high-efficiency approximate calculation of the structure factor using only a small number of Bethe eigenstates, which goes beyond the calculability of exact diagonalization. Possible probe of the structure factor via capacitive microwave spectroscopy is also briefly discussed.",
+        "primary_category": "cond-mat.str-el",
+        "categories": [
+          "cond-mat.str-el",
           "hep-th",
-          "gr-qc"
+          "math-ph"
         ],
-        "published_at": "2026-09-08T07:49:14Z",
-        "updated_at": "2026-11-28T05:59:19Z",
-        "abstract_url": "https://arxiv.org/abs/2609.08378v3",
-        "pdf_url": "https://arxiv.org/pdf/2609.08378v3",
+        "published_at": "2026-12-01T18:43:12Z",
+        "updated_at": "2026-12-01T18:43:12Z",
+        "abstract_url": "https://arxiv.org/abs/2612.02398v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.02398v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.06802993388801583,
-        "keyword_relevance": 0.07142857142857142,
-        "category_relevance": 0.0,
-        "recency": 0.6561906828703704,
-        "novelty": 0.5,
+        "semantic_relevance": 0.06637249828024719,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.2225,
+        "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.16408968139378705,
-        "explanation": "Strongest matched profile terms: magnetic monopole."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2607.20843",
-        "version": 2,
-        "title": "Dark Monopoles, Bounds on Hidden Sectors, and Cosmological Implications",
-        "authors": [
-          "Donald Liveoak",
-          "Anshuman Maharana",
-          "James D. Wells"
-        ],
-        "abstract": "Hidden sectors are a generic prediction of string theory compactifications and result in a promising landscape for dark matter model building. We consider the case of hidden sector magnetic monopoles produced via a thermal phase transition in the early Universe and subsequently diluted by pair annihilation. We show that for symmetry-breaking scales $\\gtrsim 100\\, \\text{PeV}$, the monopole abundance is unacceptably high, overclosing the Universe. Our bounds are robust against variations in the initial fraction of energy density deposited in the hidden sector, exhibiting only a weak power-law dependence on this quantity. The bound is substantially tightened in the case of multiple hidden sectors. The standard cosmology may only be recovered if one of the following is true: the hidden sector(s) are non-existent, the hidden sectors have no monopoles with symmetry-breaking scale above 100 PeV, the maximum temperature of each monopole-producing hidden sector after reheating is below its symmetry-breaking scale, or the monopole abundance is diluted by an additional physical mechanism (such as early matter domination, the Langacker-Pi mechanism, or capture by primordial black holes).",
-        "primary_category": "hep-ph",
-        "categories": [
-          "hep-ph",
-          "astro-ph.CO"
-        ],
-        "published_at": "2026-07-23T02:11:12Z",
-        "updated_at": "2026-11-24T15:22:10Z",
-        "abstract_url": "https://arxiv.org/abs/2607.20843v2",
-        "pdf_url": "https://arxiv.org/pdf/2607.20843v2",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.04442794068405691,
-        "keyword_relevance": 0.0,
-        "category_relevance": 0.0,
-        "recency": 0.20504918981481482,
-        "novelty": 0.5,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.09049749228930709,
-        "explanation": "No configured positive profile terms matched."
+        "final_preselection_score": 0.25711762422611123,
+        "explanation": "Strongest matched profile terms: dynamical structure factor."
       }
     }
   ],
   "ranked_candidates": [
     {
       "paper": {
-        "arxiv_id": "2611.33298",
-        "version": 2,
-        "title": "Spin-Wave Excitations in $\\mathrm{La_3Ni_2O_7}$: A Dynamical Mean-Field Theory and Bethe-Salpeter Equation Study",
+        "arxiv_id": "2612.07870",
+        "version": 1,
+        "title": "Holstein--Primakoff Dynamical Embedding for Finite-Temperature Response of Magnetic Quantum Materials",
         "authors": [
-          "Zhihui Luo",
-          "Zhong-Yi Xie",
-          "Cui-Qun Chen",
-          "Wéi Wú",
-          "Dao-Xin Yao"
+          "Ming Wen",
+          "Sohang Kundu"
         ],
-        "abstract": "We perform a dynamical mean-field theory (DMFT) + Bethe-Salpeter equation (BSE) study of collective spin excitations in $\\mathrm{La_3Ni_2O_7}$, using a bilayer two-orbital Kanamori-Hubbard model derived from density functional theory. Our DMFT calculations reveal a double spin-stripe ground state. On this basis, we apply the BSE to compute the lattice transverse spin susceptibility, which exhibits a damped spin-wave spectrum with a bandwidth of $\\sim$0.1 eV and a wave vector of ($π$/2, $π$/2), in good agreement with resonant inelastic x-ray scattering and inelastic neutron scattering data. We inspect the orbital-resolved bare susceptibility that provides insight into the momentum dependence of the spin-wave line shape. Further analysis of the irreducible vertex reveals notable frequency dependence in the $d_{z^2}$ orbital. Finally, we investigate the evolution of the spectrum with varying Hund's coupling and electron fillings. Our study bridges the localized and itinerant descriptions of spin excitations in $\\mathrm{La_3Ni_2O_7}$.",
-        "primary_category": "cond-mat.str-el",
+        "abstract": "Simulating quantum dynamics of interacting magnons in periodic magnetic materials poses a formidable many-body challenge, particularly at finite temperatures and in systems with complex magnetic architectures. Here, we present the Holstein--Primakoff dynamical mean-field theory (HP-DMFT) approach, a scalable quantum embedding framework that exploits the spatial locality of magnon--magnon correlations to dramatically reduce the computational cost of capturing finite-temperature spin dynamics beyond linear spin-wave theory. We demonstrate rapid and systematic convergence of magnon spectra with fragment sizes in two-dimensional ferromagnets over a broad range of temperatures. Remarkably, for 2D monolayer CrBr$_3$, we show that HP-DMFT quantitatively reproduces magnon energy shifts and linewidths measured in recent inelastic neutron scattering experiments at a negligible fraction of the computational cost of competing lattice-wide many-body treatments. Our calculations further capture the anisotropy-induced crossover from quadratic to near-cubic temperature dependence of magnon energy shifts at low temperatures, a feature that has eluded previous numerical studies. These results establish HP-DMFT as a powerful many-body platform for predictive simulations of quantum spin dynamics in complex magnetic materials.",
+        "primary_category": "physics.chem-ph",
         "categories": [
-          "cond-mat.str-el",
-          "cond-mat.supr-con"
+          "physics.chem-ph",
+          "cond-mat.str-el"
         ],
-        "published_at": "2026-11-24T19:00:22Z",
-        "updated_at": "2026-11-28T15:23:07Z",
-        "abstract_url": "https://arxiv.org/abs/2611.33298v2",
-        "pdf_url": "https://arxiv.org/pdf/2611.33298v2",
+        "published_at": "2026-12-04T17:45:08Z",
+        "updated_at": "2026-12-04T17:45:08Z",
+        "abstract_url": "https://arxiv.org/abs/2612.07870v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07870v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.18749480611567165,
-        "keyword_relevance": 0.025,
+        "semantic_relevance": 0.1584220280480837,
+        "keyword_relevance": 0.08499999999999999,
         "category_relevance": 1.0,
-        "recency": 0.7051316550925926,
+        "recency": 0.5924594907407408,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.3611358282613115,
+        "final_preselection_score": 0.3517858616957118,
+        "explanation": "Strongest matched profile terms: spin dynamics, neutron scattering, linear spin-wave theory."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.06521",
+        "version": 1,
+        "title": "Fractionalized Low and High Energy Excitations in Trimerized Spin-1/2 Chains",
+        "authors": [
+          "Snehasish Sen",
+          "Sudhansu S. Mandal"
+        ],
+        "abstract": "In a recent paper [DOI:10.1103/ztr7-yvyb], we have reported a theoretical investigation of a trimerized spin-1/2 antiferromagnetic chain with periodic sequence of couplings $J_1$-$J_1$-$J_2$, ($J_1>J_2$), realized in Na$_2$Cu$_3$Ge$_4$O$_{12}$. We here report a similar investigation in another periodic sequence of couplings $J_2$-$J_1$-$J_2$ relevant for Cu$_3$(P$_2$O$_6$OH)$_2$ compound, perform a comparative study with the former, and calculate a few more scattering spectra having experimental consequences for both the systems. We derive a low-energy effective Hamiltonian which is found to be antiferromagnetic Heisenberg interaction in a chain of composite spin-1/2 of the lowest energy eigenstates of a trimer. These lowest energy spin-1/2 eigenstates of a trimer are different for these two sequences of trimerized chains. The low energy excitations are spinons of trimer spins a la Bethe Ansatz solution of antiferromagnetic spin-1/2 chain. The higher energy fractional excitations together with these spinons, that may be probed by inelastic neutron scattering and direct resonant inelastic x-ray scattering experiments, are also obtained by calculating dynamical spin structure factor within a self-consistent mean-field approach for the full Hamiltonian via Jordan-Wigner transformation. The magnetization as a function of applied magnetic field exhibiting a plateau at 1/3 magnetization per spin is obtained for both models, consistent with experiments. We further calculate specific heat, magnetic susceptibility, indirect resonant inelastic x-ray scattering and Raman scattering spectra that are experimentally verifiable for accessing both low and high energy excitations.",
+        "primary_category": "cond-mat.str-el",
+        "categories": [
+          "cond-mat.str-el"
+        ],
+        "published_at": "2026-12-03T20:49:08Z",
+        "updated_at": "2026-12-03T20:49:08Z",
+        "abstract_url": "https://arxiv.org/abs/2612.06521v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.06521v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.13064819641926118,
+        "keyword_relevance": 0.025,
+        "category_relevance": 1.0,
+        "recency": 0.48343171296296295,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.3133848596849639,
         "explanation": "Strongest matched profile terms: neutron scattering."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2611.36877",
+        "arxiv_id": "2612.06383",
         "version": 1,
-        "title": "Boundary-controlled algebraic vorticity order in Shakti artificial spin ice",
+        "title": "Exact residual entropy of the monotile artificial spin ice and the sign of Pauling's error",
         "authors": [
-          "Chaeyeon Kim",
-          "Suhwan Yoo",
-          "Jeehoon Choi",
-          "Hee Young Kwon",
-          "Changyeon Won"
+          "Josep Batle"
         ],
-        "abstract": "In the ground states of Shakti artificial spin ice the unhappy vertices form a dimer covering, and each of them joins two perpendicular plaquettes into an L-shaped tetromino. We show that the circulation of the island moments around each tetromino, a vorticity $v=\\pm1$, is a hidden collective variable fixed by the dimer height $h$: $v=s(-1)^{\\lfloor{h/4}\\rfloor}$ with a period-4 prefactor $s$. Consequently the island coupling rule is never frustrated, $v$ is unique up to a global sign, and the total vorticity is a topological invariant set by the sample boundary. Averaged over the ground states, $v$ forms a $2\\times2$ superstructure with algebraic order whose amplitude decays as the inverse fourth root of the sample size; exact Kasteleyn calculations confirm this and suggest a closed product formula for the amplitude at the center of an Aztec-diamond sample. All vorticity patterns are projections of a single phase field set by the mean height, so the shape, size, and edge termination of a sample select which plaquettes order and with which relative signs. Straight-edged arrays behave as Aztec diamonds below a crossover temperature that decreases with their size. Half vortices are confined by strings, whereas full vortices are free, and dipolar interactions preserve the algebraic order down to a locking transition. The results provide rules for designing and reading out vorticity order in nanomagnet arrays.",
+        "abstract": "An artificial spin ice whose nanomagnets lie along the edges of the hat tiling, the tiling of the plane by the aperiodic monotile, or einstein (from the German ein Stein, 'one stone'), of Smith, Myers, Kaplan and Goodman-Strauss, has a macroscopically degenerate ground state in which one magnetic excitation is caged on every reflected tile. We show that the two vertices able to carry this excitation act together as a single not-all-equal constraint on three groups of magnets, so that the ground states are those of a zero-temperature Ising antiferromagnet on a planar network of corner-sharing triangles, with one triangle per tile and one more per reflected tile. Counting corners gives the frequency of every element of this network in the infinite tiling and, with it, a closed Pauling estimate of the entropy per magnet, $\\frac{1}{10}\\bigl[\\ln\\frac32+f\\ln6\\bigr]=0.063360$, where $f=(3-\\sqrt5)/6$ is the frequency of reflected tiles. Writing every vertex rule as a decorated star turns the number of ground states into a Kac-Ward determinant, which we evaluate exactly for patches of up to 54,289 tiles; an expansion over the supertiles of the substitution then gives the bulk entropy $0.06260(1)\\,k_B$ per magnet. Pauling's estimate is thus 1.2% too high, an error comparable in size to that for water ice but of the opposite sign. For the ice rule Pauling's count is a rigorous lower bound; we show that the same holds for not-all-equal networks in which every group of magnets has at most two legs and every loop of the high-temperature expansion is positive, and that the monotile network violates both conditions, since every reflected tile lies on two of the shortest loops and both are negative. The probability that the caged excitation occupies its doubly degenerate position is about 0.64 rather than the 2/3 of independent tiles, and its values form two separate bands across the tiling.",
         "primary_category": "cond-mat.stat-mech",
         "categories": [
           "cond-mat.stat-mech",
-          "cond-mat.mtrl-sci"
+          "cond-mat.mes-hall",
+          "cond-mat.str-el",
+          "math-ph"
         ],
-        "published_at": "2026-11-27T04:20:07Z",
-        "updated_at": "2026-11-27T04:20:07Z",
-        "abstract_url": "https://arxiv.org/abs/2611.36877v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.36877v1",
+        "published_at": "2026-12-03T13:06:37Z",
+        "updated_at": "2026-12-03T13:06:37Z",
+        "abstract_url": "https://arxiv.org/abs/2612.06383v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.06383v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.08163469066878211,
+        "semantic_relevance": 0.097527819754062,
         "keyword_relevance": 0.08571428571428572,
-        "category_relevance": 0.8,
-        "recency": 0.5225795717592593,
+        "category_relevance": 1.0,
+        "recency": 0.44328269675925924,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.29042213940544936,
+        "final_preselection_score": 0.3096443599938253,
         "explanation": "Strongest matched profile terms: spin ice."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2509.10101",
+        "arxiv_id": "2606.11584",
         "version": 2,
-        "title": "Intrinsic disorder in the candidate quantum spin ice Pr$_2$Zr$_2$O$_7$",
+        "title": "Chiral Magnons and Cycloidal Phonons in Altermagnetic CuF$_{2}$ Monolayer",
         "authors": [
-          "T. J. Hicken",
-          "P. Meadows",
-          "D. Prabhakaran",
-          "A. Szabó",
-          "S. E. Dutton",
-          "C. Castelnovo",
-          "K. Moovendaran",
-          "T. S. Northam de la Fuente",
-          "L. Mangin-Thro",
-          "G. B. G. Stenning",
-          "M. J. Gutmann",
-          "G. Sala",
-          "M. B. Stone",
-          "P. F. Henry",
-          "S. A. Barnett",
-          "D. R. Allan",
-          "D. J. Voneshen",
-          "J. P. Goff"
+          "Andrea M. León",
+          "Matías F. Torreblanca",
+          "Carmine Autieri",
+          "Jhon W. González"
         ],
-        "abstract": "Pr$_2$Zr$_2$O$_7$ is a promising example of a quantum spin liquid, where structural disorder plays a key role in enhancing quantum mechanical effects. Here we have determined the intrinsic defect structure of Pr$_2$Zr$_2$O$_7$ using neutron and x-ray scattering techniques supported by density functional theory. Our results explain the crystal field excitations by considering the non-magnetic singlets that arise on neighbouring sites. This makes a significant contribution towards the observed broadening of pinch points in the magnetic diffuse scattering, which was previously attributed purely to quantum effects.",
+        "abstract": "Altermagnetism offers a new platform for exploring unconventional collective excitations in compensated magnets. Yet, how magnetic order and lattice distortions influence the chirality of spin and lattice excitations remains largely unexplored. Here, using first-principles calculations and linear spin-wave theory, we investigate chiral magnons and cycloidal phonons in monolayer CuF$_2$, a two-dimensional $d$-wave altermagnet. We show that the characteristic altermagnetic magnon splitting originates from sublattice-dependent isotropic exchange couplings, while symmetric anisotropic exchange dominates the relativistic modifications of the magnon spectrum. Spin-orbit coupling further induces topologically nontrivial magnon bands with opposite Chern numbers. In the phonon sector, inversion symmetry enforces vanishing net phonon angular momentum while allowing hidden, atom-resolved contributions. Small structural distortions lift this compensation, giving rise to finite cycloidal phonon angular momentum. Remarkably, the magnonic and phononic responses exhibit directional complementarity: phonon angular momentum emerges along directions where altermagnetic magnon splitting is suppressed, and vice versa. These findings reveal distinct microscopic mechanisms governing magnon and phonon chirality in two-dimensional altermagnets.",
+        "primary_category": "cond-mat.mtrl-sci",
+        "categories": [
+          "cond-mat.mtrl-sci",
+          "cond-mat.str-el"
+        ],
+        "published_at": "2026-06-10T02:20:42Z",
+        "updated_at": "2026-12-04T01:24:37Z",
+        "abstract_url": "https://arxiv.org/abs/2606.11584v2",
+        "pdf_url": "https://arxiv.org/pdf/2606.11584v2",
+        "doi": "10.1016/j.mtphys.2026.102295",
+        "journal_reference": "Materials Today Physics, 102295 (2026)"
+      },
+      "score": {
+        "semantic_relevance": 0.10017870731736861,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.5073451967592593,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.3008149379687418,
+        "explanation": "Strongest matched profile terms: linear spin-wave theory."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.03281",
+        "version": 1,
+        "title": "Spin Excitons Modulated by Magnetic Orders in a Magnetic Weyl Semimetal NdAlSi",
+        "authors": [
+          "Bo Zhang",
+          "Junbo Liao",
+          "Lihao Xia",
+          "Zhentao Huang",
+          "Yanyan Shangguan",
+          "Shufan Cheng",
+          "Hao Xu",
+          "Zihang Song",
+          "Shuai Dong",
+          "Maofeng Wu",
+          "Wei Wang",
+          "Ryoichi Kajimoto",
+          "Mitsutaka Nakamura",
+          "Song Bao",
+          "Zhao-Yang Dong",
+          "Shun-Li Yu",
+          "Jian-Xin Li",
+          "Jinsheng Wen"
+        ],
+        "abstract": "We report the observation of dispersive spin excitons in the rare-earth magnetic Weyl semimetal NdAlSi through comprehensive thermodynamic and inelastic neutron scattering measurements. Notably, the behavior of spin excitons is strongly modulated by magnetic order: they remain dispersive in the paramagnetic phase, shift to higher energies and broaden in the incommensurate antiferromagnetic phase, and split into distinct branches in the commensurate ferrimagnetic phase. To elucidate the microscopic origin of this evolution, we construct an effective crystal electric field (CEF)-exchange model and calculate the excitation spectra within the random-phase approximation. This framework consistently accounts for the observed excitation dispersions and mode splitting by incorporating two magnetic-order-dependent effects: an effective renormalization of the local CEF environment associated with the concomitant reconstruction of the itinerant electronic structure across the magnetic phases, and exchange-generated molecular fields that lift the Kramers degeneracy. Our findings reveal the interplay among localized 4$f$ states, itinerant electrons, and magnetic order, and establish NdAlSi as a model platform for studying collective CEF excitations in rare-earth quantum materials.",
         "primary_category": "cond-mat.str-el",
         "categories": [
           "cond-mat.str-el"
         ],
-        "published_at": "2025-09-12T09:51:46Z",
-        "updated_at": "2026-11-23T09:25:26Z",
-        "abstract_url": "https://arxiv.org/abs/2509.10101v2",
-        "pdf_url": "https://arxiv.org/pdf/2509.10101v2",
-        "doi": null,
-        "journal_reference": null
+        "published_at": "2026-12-02T06:56:14Z",
+        "updated_at": "2026-12-02T06:56:14Z",
+        "abstract_url": "https://arxiv.org/abs/2612.03281v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.03281v1",
+        "doi": "10.1103/tpm2-778n",
+        "journal_reference": "Phys. Rev. Lett. 137, 226502 (2026)"
       },
       "score": {
-        "semantic_relevance": 0.13447486128405547,
-        "keyword_relevance": 0.08571428571428572,
+        "semantic_relevance": 0.1338489532989249,
+        "keyword_relevance": 0.025,
         "category_relevance": 1.0,
-        "recency": 0.04908275462962963,
+        "recency": 0.2861313657407407,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2868505344693594,
-        "explanation": "Strongest matched profile terms: spin ice."
+        "final_preselection_score": 0.2950951655585903,
+        "explanation": "Strongest matched profile terms: neutron scattering."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2611.30395",
+        "arxiv_id": "2612.08236",
         "version": 1,
-        "title": "Neutron Spin Resonance as Probe of Triplet Pair Density Waves in CeCoIn$_5$",
+        "title": "Direct nuclear recoil and light-ion production in OpenMC",
+        "authors": [
+          "Paul K. Romano",
+          "Ethan E. Peterson"
+        ],
+        "abstract": "Radiation damage calculations require the energy spectra of primary knock-on atoms (PKAs), the nuclei recoiling from neutron reactions. These spectra are usually computed from a multigroup neutron flux and precomputed recoil matrices. We developed a capability for the OpenMC Monte Carlo code that produces recoil nuclei and light ions directly during neutron transport. The recoil is reconstructed at each collision from the sampled emitted particles by energy and momentum conservation. A nine-coefficient surrogate model based on evaporation and pre-equilibrium physics supplies light-ion distributions missing from the processed data. With OpenMC's tallies, users can compute detailed PKA spectra by reaction, nuclide, and energy. Across 56,431 comparisons with ENDF/B-VIII.1 data, mean recoil energies for elastic and inelastic neutron scattering agree within a few percent or better. Agreement is more limited for charged-particle reactions that rely on the surrogate, with mean recoil energies differing by several to more than ten percent, and for reactions emitting several particles, which are sampled without correlations. For steel in a fusion vacuum-vessel spectrum, total PKA yields from OpenMC agree with the SPECTRA-PKA code within 0.24%. For tungsten, SPECTRA-PKA overpredicts elastic and capture rates by 33% and 64% because its recoil matrices lack resonance self-shielding, which continuous-energy transport accounts for.",
+        "primary_category": "physics.comp-ph",
+        "categories": [
+          "physics.comp-ph",
+          "cond-mat.mtrl-sci",
+          "nucl-th"
+        ],
+        "published_at": "2026-12-04T19:35:07Z",
+        "updated_at": "2026-12-04T19:35:07Z",
+        "abstract_url": "https://arxiv.org/abs/2612.08236v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08236v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.10486959450056194,
+        "keyword_relevance": 0.025,
+        "category_relevance": 0.8,
+        "recency": 0.6020066550925925,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.29364198303451217,
+        "explanation": "Strongest matched profile terms: neutron scattering."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.08449",
+        "version": 1,
+        "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
+        "authors": [
+          "Niccolò Baldelli",
+          "Filippo Vicentini"
+        ],
+        "abstract": "We introduce a quasiparticle ansatz for Neural Quantum States that gives access to spectral functions of large two dimensional systems, constructed from a ground state expressed as a Vision Transformer with a String Bond State head. We show that by projecting the Hamiltonian onto the tangent space of a single tensor of the head of the ground state, we can compute energies and spectral weights for localized excitations from a linear eigenvalue problem. We validate the method by computing the Dynamical Structure Factor of the square lattice Heisenberg model up to $48\\times48$ sites. We perform the same calculation for the triangular lattice on systems of up to $N=1728$ spins, and argue that the magnon at the $Y_1$ point lies above the continuum edge, suggesting its decay.",
+        "primary_category": "cond-mat.str-el",
+        "categories": [
+          "cond-mat.str-el",
+          "quant-ph"
+        ],
+        "published_at": "2026-12-05T00:27:11Z",
+        "updated_at": "2026-12-05T00:27:11Z",
+        "abstract_url": "https://arxiv.org/abs/2612.08449v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.08449v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.04349775131806746,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.6273596643518519,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.28730995452831554,
+        "explanation": "Strongest matched profile terms: dynamical structure factor."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.05604",
+        "version": 1,
+        "title": "Longitudinal and transverse excitations of the triangular-lattice Heisenberg antiferromagnet from the quantum to the semiclassical limit",
+        "authors": [
+          "I. L. Pomponio",
+          "C. J. Gazza",
+          "E. A. Ghioldi",
+          "A. E. Trumper",
+          "L. O. Manuel"
+        ],
+        "abstract": "The excitation continua of magnetically ordered triangular-lattice Heisenberg antiferromagnets persist even for spin values larger than $S=1/2$ and have been attributed to different mechanisms, such as multimagnon processes or quasi-free spinons. Here we analyze the evolution of the dynamical structure factor of the triangular-lattice Heisenberg antiferromagnet as a function of the spin $S$ within the $1/\\mathcal{N}$-corrected Schwinger-boson theory, where magnons arise as two-spinon bound states and the continuum is made of quasi-free spinon pairs. We separate the structure factor into its purely longitudinal and purely transverse contributions with respect to the local ordered moment, and examine how the semiclassical limit is recovered as $S$ increases. The longitudinal channel exposes a portion of the spinon continuum that is progressively suppressed as the spin increases and shows no Higgs-like mode. In the transverse channels, the bound states converge to the semiclassical magnons, except near the $M$ and $K/2$ points of the Brillouin zone, where the magnon dispersion overlaps with a region of high density of free spinon pair states and splits into two branches. Using the Fierz rearrangement freedom to rewrite the interaction, we show that the high-density region can be shifted away from the magnon poles. This allows us to fit the magnetic spectrum of the nearly isotropic $S=5/2$ triangular-lattice antiferromagnet K$_2$Mn(SeO$_3$)$_2$. The Schwinger-boson theory reproduces both the magnon bands and the continuum as well as nonlinear spin-wave theory does, which raises the question of the nature of the magnetic excitations of this compound.",
+        "primary_category": "cond-mat.str-el",
+        "categories": [
+          "cond-mat.str-el"
+        ],
+        "published_at": "2026-12-03T12:49:21Z",
+        "updated_at": "2026-12-03T12:49:21Z",
+        "abstract_url": "https://arxiv.org/abs/2612.05604v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.05604v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.08117591075145902,
+        "keyword_relevance": 0.02,
+        "category_relevance": 1.0,
+        "recency": 0.44178385416666666,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.2857075452548232,
+        "explanation": "Strongest matched profile terms: dynamical structure factor."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.01477",
+        "version": 1,
+        "title": "Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations",
         "authors": [
           "David W. Tam",
-          "Ilaria Maccari",
-          "Stéphane Raymond",
-          "Barry Winn",
-          "Paul Steffens",
-          "Arno Hiess",
-          "Jacques Ollivier",
-          "Dariusz Jakub Gawryluk",
-          "Ekaterina Pomjakushina",
-          "Aline Ramires",
+          "Ermanno Botti",
+          "Flaviano José dos Santos",
+          "Christof Niedermayer",
+          "David Voneshen",
+          "Alexandra A. Turrini",
+          "Bertrand Roessli",
+          "Ryusuke Misawa",
+          "Tsuyoshi Kimura",
+          "Iurii Timrov",
           "Michel Kenzelmann"
         ],
-        "abstract": "Spin resonance modes are among the most characteristic collective excitations of unconventional superconductors, yet their microscopic origin remains unresolved. Although commonly interpreted as purely magnetic excitations, this picture does not explain the rich magnetic field evolution of these modes observed in heavy-fermion superconductors. Here we combine inelastic neutron scattering and symmetry analysis to investigate the evolution of the spin resonance modes in the heavy-fermion superconductor CeCoIn$_5$ under an in-plane magnetic field. At high fields, approaching the upper critical field of the superconductor, we discover a third resonance mode with relatively high intensity. We demonstrate that the resonance branches observed experimentally can be interpreted as collective modes of the superconducting condensate involving transitions to excited superconducting states. This framework provides a unified interpretation of the field-induced splitting of the resonance, the newly observed mode at high fields, the relative neutron scattering intensities of each mode, and provides the first direct evidence that a spin resonance mode can be associated with a singlet-triplet excitation of a superconductor.",
-        "primary_category": "cond-mat.supr-con",
-        "categories": [
-          "cond-mat.supr-con",
-          "cond-mat.str-el"
-        ],
-        "published_at": "2026-11-23T09:57:27Z",
-        "updated_at": "2026-11-23T09:57:27Z",
-        "abstract_url": "https://arxiv.org/abs/2611.30395v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.30395v1",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.1358098019383786,
-        "keyword_relevance": 0.05,
-        "category_relevance": 1.0,
-        "recency": 0.05186197916666667,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.27880060878893703,
-        "explanation": "Strongest matched profile terms: neutron scattering."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2611.34565",
-        "version": 1,
-        "title": "Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics",
-        "authors": [
-          "Joakim Stenborg",
-          "Davide Gambino",
-          "Björn Alling"
-        ],
-        "abstract": "The region of fcc stability in Fe-rich Fe-Cr alloys, the $γ$-loop, has an anomalous shape: at low temperatures, Cr addition initially stabilizes fcc, but above 8 at.% Cr it stabilizes bcc. At high temperatures, Cr always stabilizes bcc. This behavior reflects a delicate balance between magnetic, vibrational and configurational free-energy contributions that is challenging to capture from first principles. We investigate phase stability in Fe1-xCrx (x = 0, 0.05, 0.10, 0.15) using coupled atomistic spin dynamics and ab initio molecular dynamics with thermodynamic integration. Gibbs free energy differences between fcc and bcc are calculated from 800 to 1800 K. Our calculations reproduce the experimental $γ$-loop and its compositional dependence, with near-quantitative accuracy for the $γ$-$δ$ transition. The $α$-$γ$ boundary, including its anomalous shape, is reproduced qualitatively, although transition temperatures are underestimated by approximately 200 K. Static calculations of magnetically ordered and disordered states provide an explanation: in ordered states, increasing Cr initially reduces the energetic preference for bcc over fcc, whereas in disordered states, Cr progressively stabilizes bcc at all compositions. Vibrational effects contribute to phase stability, while atomic short-range clustering at higher Cr content ($x \\geq 0.15$) may explain the observed closing of the $γ$-loop from below. The simulations reveal finite Cr moments in the paramagnetic state, whose magnitudes depend on their local magnetic environment. The results demonstrate that the anomalous $γ$-loop arises from the interplay of magnetic energetics, magnetic disorder, lattice vibrations and chemical clustering, which must be treated on equal footing to capture phase stability from first principle",
+        "abstract": "Understanding the origin and phenomenology of ferroelectric materials remains of significant interest for technological applications such as computing, nonvolatile memory, low-power electronics, and multifunctional magnetoelectric devices. Ferroelectricity in CoCr$_2$O$_4$ is associated with a ferrimagnetic spin spiral whose large incommensurate wavevector lies outside the stability region predicted by the classical theory of spinels, pointing to a missing ingredient in the conventional description. Here, we determine the magnetic Hamiltonian of CoCr$_2$O$_4$ using density-functional theory calculations with Hubbard $U$ corrections. We compute the magnetic exchange interactions using two complementary first-principles approaches: the magnetic force theorem and total-energy differences. The resulting Heisenberg Hamiltonian is used within linear spin-wave theory to calculate the magnon dispersion, which we compare with inelastic neutron scattering measurements on a single crystal. We find that Hubbard $U$ parameters obtained from linear-response theory yield exchange interactions that are substantially underestimated compared with experiment. Agreement with the measured exchange interactions is achieved by empirically reducing the $U$ parameters, which leads to a dramatic enhancement of both the direct Cr-Cr exchange and the Co-Cr superexchange. The enhanced direct exchange gives rise to a liquid-like manifold of low-energy spin fluctuations extending along the entire antiferromagnetic zone boundary at nearly constant wavevector magnitude $|Q|$, characteristic of a spiral spin liquid. The ground-state spiral order emerges at low temperatures when the rotational degeneracy of this manifold is lifted. We establish a hierarchy of magnetic energy scales underlying the magnetoelectric behavior of CoCr$_2$O$_4$.",
         "primary_category": "cond-mat.mtrl-sci",
         "categories": [
           "cond-mat.mtrl-sci"
         ],
-        "published_at": "2026-11-25T15:34:16Z",
-        "updated_at": "2026-11-25T15:34:16Z",
-        "abstract_url": "https://arxiv.org/abs/2611.34565v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.34565v1",
+        "published_at": "2026-12-01T10:20:54Z",
+        "updated_at": "2026-12-01T10:20:54Z",
+        "abstract_url": "https://arxiv.org/abs/2612.01477v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.01477v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.09858782603307623,
-        "keyword_relevance": 0.05714285714285714,
+        "semantic_relevance": 0.13998373410513215,
+        "keyword_relevance": 0.045,
         "category_relevance": 0.8,
-        "recency": 0.33109953703703704,
+        "recency": 0.17889756944444443,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2717601897043023,
-        "explanation": "Strongest matched profile terms: spin dynamics."
+        "final_preselection_score": 0.27213243729175396,
+        "explanation": "Strongest matched profile terms: neutron scattering, linear spin-wave theory."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2611.33544",
+        "arxiv_id": "2612.02398",
         "version": 1,
-        "title": "Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe",
+        "title": "Integrable Halperin fractional quantum Hall edges beyond free theory",
         "authors": [
-          "Do Hoon Kiem",
-          "Parul R. Raghuvanshi",
-          "David S. Parker",
-          "Lucas Lindsay",
-          "Valentino R. Cooper",
-          "Tom Berlijn"
+          "Zihan Zhou",
+          "Chen Bai",
+          "Yuqi Li",
+          "Biao Lian",
+          "Xiao Wang"
         ],
-        "abstract": "Metallic altermagnets are promising for spintronics, but most altermagnets are insulating. Doping can induce metallicity, but introduces chemical and magnetic disorder that is challenging to model from first principles. Here, we introduce a machine-learning approach that renormalizes first-principles calculations onto disordered spin-fermion models. The learned models accurately reproduce first-principles magnetic and electronic properties and enable predictions of millions of inequivalent long-range exchange couplings in large disordered supercells. Applied to Sb-doped MnTe, the approach shows that altermagnetism persists up to about 25\\% Sb, and reveals disorder broadening as a new factor controlling spin selectivity. More broadly, our work opens a route to combining renormalization with machine-learned Hamiltonians for strongly disordered materials.",
-        "primary_category": "cond-mat.mtrl-sci",
-        "categories": [
-          "cond-mat.mtrl-sci",
-          "cond-mat.dis-nn",
-          "cond-mat.str-el"
-        ],
-        "published_at": "2026-11-24T23:41:02Z",
-        "updated_at": "2026-11-24T23:41:02Z",
-        "abstract_url": "https://arxiv.org/abs/2611.33544v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.33544v1",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.10058513465684085,
-        "keyword_relevance": 0.0,
-        "category_relevance": 1.0,
-        "recency": 0.24835358796296297,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2700986693918747,
-        "explanation": "No configured positive profile terms matched."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2611.31548",
-        "version": 1,
-        "title": "Spin Hamiltonian, magnetic anisotropy and excitation spectrum in altermagnetic $α$-MnTe from first principles",
-        "authors": [
-          "Matteo Costa",
-          "Dario Fiore Mosca",
-          "Cesare Franchini",
-          "Leonid V. Pourovskii"
-        ],
-        "abstract": "The hexagonal altermagnet $α$-MnTe combines a near-room-temperature collinear order with a strongly spin-split electronic structure, yet the microscopic origin of its easy-plane anisotropy, its zone-center magnon gap and its anomalously large magnetostriction have remained unexplained. We derive the complete low-energy magnetic Hamiltonian of $α$-MnTe from first principles, combining density functional theory and dynamical mean-field theory with a force-theorem evaluation of the full anisotropic intersite exchange, single-ion terms and classical dipolar couplings. The isotropic exchange, including the altermagnetic splitting of the tenth-neighbor coupling, agrees with inelastic neutron scattering data. Contrary to the common single-ion picture, we find that the easy-plane anisotropy and the magnon gap at $Γ$ are governed by classical dipole-dipole interactions, which enhance the zone-center magnon splitting threefold leading to quantitative agreement with experiment, while the Dzyaloshinskii-Moriya term is irrelevant despite its size. The same Hamiltonian reproduces the chiral magnon splitting along antinodal directions, mirroring the electronic spin splitting, and quantitatively accounts for the giant magnetovolume coupling of $α$-MnTe through the volume dependence of superexchange.",
+        "abstract": "We reveal the integrability of the interacting chiral edge field theories of two families of Halperin fractional quantum Hall states, which can be mapped to an affine Gaudin field theory. This establishes the first intrinsically interacting integrable theory of chiral topological edge states that is scaling invariant but not a conformal field theory. We prove the existence of infinitely many mutually commuting local conserved charges, and construct an algebraic Bethe ansatz solution for the field theory. Using Bethe ansatz, we further derive the dynamical structure factor for the charge density response, which is related to the bulk topological order via a sum rule. In the infinitely long edge limit, the structure factor admits an analytical expression as a function of the energy-to-momentum ratio, which is nonzero only in a finite interval of velocities. Using the $ν=4/3$ fractional quantum Hall edge as a benchmark, we numerically verified the machine-precision agreement between the conformal-basis exact diagonalization and the Bethe ansatz. We further show that the Bethe ansatz allows high-efficiency approximate calculation of the structure factor using only a small number of Bethe eigenstates, which goes beyond the calculability of exact diagonalization. Possible probe of the structure factor via capacitive microwave spectroscopy is also briefly discussed.",
         "primary_category": "cond-mat.str-el",
         "categories": [
-          "cond-mat.str-el"
+          "cond-mat.str-el",
+          "hep-th",
+          "math-ph"
         ],
-        "published_at": "2026-11-23T20:59:03Z",
-        "updated_at": "2026-11-23T20:59:03Z",
-        "abstract_url": "https://arxiv.org/abs/2611.31548v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.31548v1",
+        "published_at": "2026-12-01T18:43:12Z",
+        "updated_at": "2026-12-01T18:43:12Z",
+        "abstract_url": "https://arxiv.org/abs/2612.02398v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.02398v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.10881512082884012,
-        "keyword_relevance": 0.025,
+        "semantic_relevance": 0.06637249828024719,
+        "keyword_relevance": 0.02,
         "category_relevance": 1.0,
-        "recency": 0.10929253472222222,
+        "recency": 0.2225,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2661460578452003,
-        "explanation": "Strongest matched profile terms: neutron scattering."
+        "final_preselection_score": 0.25711762422611123,
+        "explanation": "Strongest matched profile terms: dynamical structure factor."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2611.32739",
-        "version": 1,
-        "title": "Neutron Spectroscopy Transformed: Deuterated ZIF-8 and Machine-Learned Potentials Catch Nitrogen Threading Its Gates",
+        "arxiv_id": "2607.18594",
+        "version": 2,
+        "title": "Data-driven Design of Metal-Organic Frameworks with Tunable Negative Thermal Expansion",
         "authors": [
-          "Jeff Armstrong",
-          "Hamish Cavaye",
-          "Pankaj Sharma",
-          "Matthew E. Potter"
+          "Prathami Divakar Kamath",
+          "Francesco Tavani",
+          "Alin Marin Elena",
+          "Théo Jaffrelot Inizan",
+          "Yen-hsu Lin",
+          "Jian Yin",
+          "Wenqian Xu",
+          "Omar M. Yaghi",
+          "Kristin A. Persson"
         ],
-        "abstract": "We report a step change in what inelastic neutron scattering (INS) can reveal, by combining machine-learned interatomic potentials (MLIPs) with deliberate deuteration of the sample. INS's prowess in charting framework and guest motions within porous materials during in situ dosing has historically had one caveat: costly density-functional-theory calculations are a major bottleneck in the speed and depth of analysis. We show that rapid frontier MLIPs remove this bottleneck on both counts, keeping pace with the experiment while bringing a new level of insight. Deuterating the linkers of ZIF-8 pries apart bands that overlap in the hydrogenous framework, and we test four MLIPs against eight stages of nitrogen dosing at 77 K. On loading, a previously unobserved band appears at 270 cm^-1 and grows gradually through the dosing series. The simulations trace it to single N2 molecules threaded end-on through four-ring windows, each turning its ring of linkers and propping the window open, and unbiased dynamics catch molecules threading into the windows on their own, finding a free-energy trap that crowding stabilizes. This is the first vibrational signature of the threaded state and, crucially, its intensity directly counts the threading over the slow, macroscopic timescale of gas uptake, in situ. More broadly, the simulations explain how each framework band responds to its guests, establishing MLIP-assisted inelastic neutron scattering as a route to mechanism, not just assignment.",
+        "abstract": "Materials with negative thermal expansion (NTE) are essential for applications requiring precise control of thermal expansion. Owing to their exceptional chemical tunability, flexible architectures, and low-energy lattice vibrations, metal-organic frameworks (MOFs) represent a rich platform for exploring NTE. However, uncovering the structural motifs that govern NTE across the enormous MOF design space remains experimentally challenging, and large-scale first-principles phonon calculations are computationally prohibitive. Here, we comprehensively evaluate the factors influencing NTE in MOFs by utilizing a high-throughput workflow based on MACE-MP-MOF0, a machine learning interatomic potential fine-tuned for MOFs with near-ab initio accuracy, to construct PhononMOFdb, a database of phonons, inelastic neutron scattering spectra, bulk moduli, and heat capacities for over 12,000 MOFs. High-throughput screening of a representative subset of 7,000 MOFs from this database reveals that highly porous cubic topology frameworks with heavier, lower-valent metal nodes favor strong NTE, while linker functionalization provides a practical handle for tuning NTE magnitude and sign without compromising mechanical stability. Experimental validation via high-resolution temperature-dependent synchrotron powder X-ray diffraction on the Ce-UiO-66 MOF and its brominated variants confirms the design recipe. This work establishes a data-driven strategy for engineering NTE in MOFs, showing how machine learning-accelerated discovery and targeted experimental validation together unlock predictive materials design.",
         "primary_category": "cond-mat.mtrl-sci",
         "categories": [
-          "cond-mat.mtrl-sci",
-          "physics.chem-ph"
+          "cond-mat.mtrl-sci"
         ],
-        "published_at": "2026-11-24T14:53:53Z",
-        "updated_at": "2026-11-24T14:53:53Z",
-        "abstract_url": "https://arxiv.org/abs/2611.32739v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.32739v1",
+        "published_at": "2026-07-21T00:02:56Z",
+        "updated_at": "2026-11-30T21:02:30Z",
+        "abstract_url": "https://arxiv.org/abs/2607.18594v2",
+        "pdf_url": "https://arxiv.org/pdf/2607.18594v2",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.11803670936515293,
-        "keyword_relevance": 0.05,
+        "semantic_relevance": 0.0407057205907525,
+        "keyword_relevance": 0.025,
         "category_relevance": 0.8,
-        "recency": 0.20259403935185186,
+        "recency": 0.1095920138888889,
         "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.26587592314950403,
+        "final_preselection_score": 0.21552677565472755,
         "explanation": "Strongest matched profile terms: neutron scattering."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2611.33294",
+        "arxiv_id": "2612.07670",
         "version": 1,
-        "title": "Spin superfluid transport of magnons in altermagnetic insulators",
+        "title": "Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization",
         "authors": [
-          "Dele Li",
-          "Meng-Han Zhang",
-          "Dao-Xin Yao"
+          "J. M. Romero"
         ],
-        "abstract": "We study the spin superfluidity for Lieb and inverse Lieb lattices in altermagnets, which enables coherent transport of spin angular momentum carried by the phase of an easy-plane Néel order. The easy-plane anisotropy supplies the $U(1)$ platform, while the nonrelativistic spin splitting generates sublattice-alternating exchange imbalance with $B_{1g}$ symmetry. Via a continuum theory and Landau-Lifshitz-Gilbert simulations, we find that the Goldstone mode becomes quadratic at the critical stability boundary. An axial phase gradient transfers phase-channel spectral weight to the gapped mode, whereas a diagonal flow leaves these signatures absent. The spin superfluid exhibits momentum-space anisotropy due to the chiral-splitting magnon dispersion, while strong fields or elevated temperatures suppress phase coherence. Accounting for the contribution of thermal magnons at the interface, we present that the critical spin flow varies with the injection angle under the altermagnetic crystal-field effects. The spin-superfluid decay length scales with the interfacial spin-mixing conductance, which can be measured by the spin Hall magnetoresistance and spin Seebeck effect. Our findings establish altermagnetic insulators, particularly $\\mathrm{La_2O_3FeMnSe_2}$, as promising platforms for low-dissipation spin transport.",
-        "primary_category": "cond-mat.mes-hall",
-        "categories": [
-          "cond-mat.mes-hall"
-        ],
-        "published_at": "2026-11-24T19:00:12Z",
-        "updated_at": "2026-11-24T19:00:12Z",
-        "abstract_url": "https://arxiv.org/abs/2611.33294v1",
-        "pdf_url": "https://arxiv.org/pdf/2611.33294v1",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.12663481031595106,
-        "keyword_relevance": 0.014999999999999998,
-        "category_relevance": 0.5,
-        "recency": 0.22397569444444446,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.23313323408662243,
-        "explanation": "Strongest matched profile terms: spin Seebeck effect."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2507.05618",
-        "version": 3,
-        "title": "Spin Current Generation Controlled by the Néel State in a Compensated Ferrimagnet",
-        "authors": [
-          "Xin Theng Lee",
-          "Takahiro Misawa",
-          "Mamoru Matsuo",
-          "Takeo Kato"
-        ],
-        "abstract": "Compensated ferrimagnets, which break sublattice and time-reversal symmetries in the ground state, exhibit an isotropic ferromagnet-like spin splitting despite a vanishing net magnetization, in contrast to altermagnets with momentum-dependent spin splitting. We investigate how isotropic spin splitting manifests in spin transport by analyzing the spin Seebeck effect and spin pumping in a junction between a compensated ferrimagnet and a normal metal. We show that compensated ferrimagnets generate a sizable spin Seebeck signal, with a sign that can be reversed by switching between the two Néel states. Furthermore, we demonstrate that spin pumping exhibits a Néel-state-dependent resonance splitting, which is absent in conventional antiferromagnets. These results identify spin pumping as a natural readout mechanism for compensated ferrimagnets and establish them as promising magnetization-free building blocks for spintronic memory devices.",
-        "primary_category": "cond-mat.mes-hall",
-        "categories": [
-          "cond-mat.mes-hall"
-        ],
-        "published_at": "2025-07-08T02:57:07Z",
-        "updated_at": "2026-11-24T03:35:00Z",
-        "abstract_url": "https://arxiv.org/abs/2507.05618v3",
-        "pdf_url": "https://arxiv.org/pdf/2507.05618v3",
-        "doi": "10.1103/52g1-n617",
-        "journal_reference": "Phys. Rev. B 114, 254408 (2026)"
-      },
-      "score": {
-        "semantic_relevance": 0.1276617557610214,
-        "keyword_relevance": 0.014999999999999998,
-        "category_relevance": 0.5,
-        "recency": 0.14366319444444445,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2255641095369041,
-        "explanation": "Strongest matched profile terms: spin Seebeck effect."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2608.27976",
-        "version": 3,
-        "title": "A different kind of continuum limit for the three-dimensional U(1) gauge theory",
-        "authors": [
-          "Andreas Athenodorou",
-          "Claudio Bonati",
-          "Ivan Soler Calero"
-        ],
-        "abstract": "In three-dimensional compact U(1) lattice gauge theory color confinement can be understood analytically through the dynamics of magnetic monopoles. However, its continuum limit is pathological, since the ratio of the glueball masses to the square root of the string tension vanishes as the continuum limit is approached. We investigate a simple extension of the Wilson action in which the total number of lattice monopoles is coupled to an additional parameter $μ$. By tuning $β$ and $μ$ simultaneously, we identify a line of constant physics along which the ratio of the lightest glueball mass to the square root of the string tension remains constant. We further show that the same scaling is satisfied, within numerical uncertainties, by the other low-lying glueball masses considered in this work. Along this trajectory, the string tension in lattice units decreases with increasing $β$, thus suggesting that the modified lattice action may provide a regularization of three-dimensional compact U(1) gauge theory with a physically well-behaved continuum limit.",
-        "primary_category": "hep-lat",
-        "categories": [
-          "hep-lat",
-          "cond-mat.stat-mech",
-          "hep-th"
-        ],
-        "published_at": "2026-08-28T06:46:33Z",
-        "updated_at": "2026-11-28T11:06:00Z",
-        "abstract_url": "https://arxiv.org/abs/2608.27976v3",
-        "pdf_url": "https://arxiv.org/pdf/2608.27976v3",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.04047591655203818,
-        "keyword_relevance": 0.0,
-        "category_relevance": 0.8,
-        "recency": 0.6828125,
-        "novelty": 0.5,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.2164954124484172,
-        "explanation": "No configured positive profile terms matched."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2604.26431",
-        "version": 2,
-        "title": "Dirac monopole potentials with high charges underlying nonlinear waves",
-        "authors": [
-          "Yan-Hong Qin",
-          "Jin-Peng Yang",
-          "Li-Chen Zhao"
-        ],
-        "abstract": "We investigate topological vector potentials underlying the phases of nonlinear waves by performing Dirac's magnetic monopole theory in an extended complex plane, taking into account self-steepening effects while ignoring the usual cubic nonlinearities. We uncover that the simple poles and third-order poles of the density function constitute virtual monopole fields with higher charges $\\pm3/2$ and $\\pm5/2$, respectively. These results are in sharp contrast to the previous findings, where the simple zeros of the density function yield charges $\\pm1/2$. We choose scalar and vector rogue waves as well as bright solitons to demonstrate the Dirac monopole potentials. These results confirm a series of quantized magnetic charges for virtual monopoles underlying nonlinear waves, and reveal new relations between poles of density functions and topological charges.",
-        "primary_category": "nlin.PS",
-        "categories": [
-          "nlin.PS"
-        ],
-        "published_at": "2026-04-29T08:40:42Z",
-        "updated_at": "2026-11-26T11:55:25Z",
-        "abstract_url": "https://arxiv.org/abs/2604.26431v2",
-        "pdf_url": "https://arxiv.org/pdf/2604.26431v2",
-        "doi": null,
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.05018492866380781,
-        "keyword_relevance": 0.025,
-        "category_relevance": 0.0,
-        "recency": 0.4371021412037037,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.1725434320190839,
-        "explanation": "Strongest matched profile terms: magnetic monopole."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2609.02742",
-        "version": 2,
-        "title": "An Exact Engine for Black-Hole Jets: A Self-Gravitating Einstein--Maxwell Split-Monopole Solution",
-        "authors": [
-          "Yu Wang"
-        ],
-        "abstract": "For fifty years the Blandford--Znajek mechanism has been a mechanism and not an exact solution: force-free electrodynamics on a prescribed metric, with the jet's own field carrying no weight. Here that field gravitates. A split monopole weighs as much as a magnetic monopole, so its self-gravity is the magnetic Reissner--Nordström geometry; two copies glued across an equatorial current sheet put hole, disk and jet-driving flux into one spacetime, and force-free plasma makes a magnetosphere of it. For this idealized configuration the static solution is exact at any magnetic flux, the rotating one is exact at first order in rotation and at any flux, and extraction is treated adiabatically. Three things then follow that no test-field calculation can see. First, a steady jet is impossible. A stationary horizon cannot be heated but a slipping magnetosphere necessarily heats it, so the only stationary state is a dead one corotating with the hole, and a working jet is a black hole in decay at rates the field equations fix rather than assume. Second, flux enters the laws of black-hole mechanics as a charge, sharing one extremality budget with spin. That budget caps the jet power at $c^5/48G$, at leading order in rotation, whatever the mass. Third, the lifetime output is finite: a maximally spinning hole delivers $1-e^{1/4}/\\sqrt2=9.2\\%$ of its mass and grows its horizon area by exactly $\\sqrt e$. In the maximal flux limit the horizon's own moment of inertia vanishes with the irrational exponent $(\\sqrt{17}-1)/2$ set by the near-horizon throat, and what is left is a rotating hole whose angular momentum has passed to its own field.",
-        "primary_category": "astro-ph.HE",
-        "categories": [
-          "astro-ph.HE",
-          "gr-qc"
-        ],
-        "published_at": "2026-09-02T15:47:06Z",
-        "updated_at": "2026-11-26T10:30:08Z",
-        "abstract_url": "https://arxiv.org/abs/2609.02742v2",
-        "pdf_url": "https://arxiv.org/pdf/2609.02742v2",
-        "doi": "10.3724/AstroComm-20260012",
-        "journal_reference": null
-      },
-      "score": {
-        "semantic_relevance": 0.041350459861261776,
-        "keyword_relevance": 0.025,
-        "category_relevance": 0.0,
-        "recency": 0.4296990740740741,
-        "novelty": 1.0,
-        "feedback_affinity": 0.5,
-        "final_preselection_score": 0.16782761434497523,
-        "explanation": "Strongest matched profile terms: magnetic monopole."
-      }
-    },
-    {
-      "paper": {
-        "arxiv_id": "2609.08378",
-        "version": 3,
-        "title": "Scalar Casimir Effect on a Two-Dimensional Sphere with a Wu--Yang Magnetic Monopole",
-        "authors": [
-          "Jun-Cheng Zhang",
-          "Xiao-Yin Pan",
-          "Juhao Wu",
-          "Qing-hai Wang"
-        ],
-        "abstract": "We investigate the Casimir effect of a complex scalar field on a two-dimensional sphere threaded by a fixed Wu--Yang magnetic monopole at the center. In this background the charged scalar field is a section of a nontrivial complex line bundle over $S^2$, reflecting the monopole's nontrivial topology. We solve the Klein--Gordon equation analytically and compute the Casimir energy using a generalized Abel--Plana formula for multivalued functions. We find that the monopole can reverse the sign of the Casimir pressure, turning an attractive force into a repulsive one when the monopole strength is sufficiently large. This behavior persists across a broad range of curvature couplings and suggests that Wu--Yang monopoles may provide a source of repulsive vacuum stress, with possible implications for gravitational and cosmological settings.",
+        "abstract": "In five spacetime dimensions the axial torsion and the Hodge dual $\\hodge F$ of an Abelian field strength are both 3-forms, so they admit a linear, gauge-invariant coupling $\\frac\\lambda4\\,T\\cdot\\hodge F$: the Nieh--Yan 3-form wedged with $F$. In the resulting Einstein--Cartan model the Sciama--Kibble equation is solved uniquely by $T=α\\hodge F$, so the torsion is sourced by the dual field strength. Inverting it, $F=-α^{-1}\\hodge\\Ax$, Maxwell's equations become first-order equations for the torsion. Its exterior derivative is the electric current, which is the Nieh--Yan density, and its divergence is the magnetic current, carried by the antisymmetric Riemann--Cartan Ricci tensor. Magnetic monopoles, which are strings in 5D, are therefore torsion defects, and Dirac quantization becomes a quantization of torsion fluxes. We give an exact magnetic black string dressed with torsion. We then realize the construction in a Randall--Sundrum brane world on an interval, with constant $α$, where the monopole string ends on the branes as a point-like monopole. The connection induced on the brane is torsion-free for the photon zero mode, while the 4D Maxwell field is the antisymmetric part of the extrinsic curvature of the brane, so the 4D monopole equation is Gauss's law for that curvature. The Dirac integer is the same for the 5D bare, 5D canonical and 4D effective charges, and the torsion-flux quantization carries over to the brane. Brane currents induce only a contact axial torsion, far below experimental bounds.",
         "primary_category": "hep-th",
         "categories": [
           "hep-th",
           "gr-qc"
         ],
-        "published_at": "2026-09-08T07:49:14Z",
-        "updated_at": "2026-11-28T05:59:19Z",
-        "abstract_url": "https://arxiv.org/abs/2609.08378v3",
-        "pdf_url": "https://arxiv.org/pdf/2609.08378v3",
+        "published_at": "2026-12-04T15:38:42Z",
+        "updated_at": "2026-12-04T15:38:42Z",
+        "abstract_url": "https://arxiv.org/abs/2612.07670v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.07670v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.06802993388801583,
+        "semantic_relevance": 0.05833707913682917,
         "keyword_relevance": 0.07142857142857142,
         "category_relevance": 0.0,
-        "recency": 0.6561906828703704,
-        "novelty": 0.5,
+        "recency": 0.581484375,
+        "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.16408968139378705,
+        "final_preselection_score": 0.20225726596871602,
         "explanation": "Strongest matched profile terms: magnetic monopole."
       }
     },
     {
       "paper": {
-        "arxiv_id": "2607.20843",
-        "version": 2,
-        "title": "Dark Monopoles, Bounds on Hidden Sectors, and Cosmological Implications",
+        "arxiv_id": "2612.06657",
+        "version": 1,
+        "title": "SNAP: a global synthesis protocol for quantum circuits",
         "authors": [
-          "Donald Liveoak",
-          "Anshuman Maharana",
-          "James D. Wells"
+          "Sohan Ghosh",
+          "David Raveh",
+          "Lukasz Cincio",
+          "Isaac Kim"
         ],
-        "abstract": "Hidden sectors are a generic prediction of string theory compactifications and result in a promising landscape for dark matter model building. We consider the case of hidden sector magnetic monopoles produced via a thermal phase transition in the early Universe and subsequently diluted by pair annihilation. We show that for symmetry-breaking scales $\\gtrsim 100\\, \\text{PeV}$, the monopole abundance is unacceptably high, overclosing the Universe. Our bounds are robust against variations in the initial fraction of energy density deposited in the hidden sector, exhibiting only a weak power-law dependence on this quantity. The bound is substantially tightened in the case of multiple hidden sectors. The standard cosmology may only be recovered if one of the following is true: the hidden sector(s) are non-existent, the hidden sectors have no monopoles with symmetry-breaking scale above 100 PeV, the maximum temperature of each monopole-producing hidden sector after reheating is below its symmetry-breaking scale, or the monopole abundance is diluted by an additional physical mechanism (such as early matter domination, the Langacker-Pi mechanism, or capture by primordial black holes).",
-        "primary_category": "hep-ph",
+        "abstract": "In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision. We introduce a synthesis method that can substantially reduce the cost of rotations for many applications of interest, such as state preparation and Trotterized time evolution. Instead of using the common approach where each rotation in the circuit is independently synthesized with a local error objective, we instead consider a global error objective. We build a library of \"cheap\" rotation angles which decompose into few T gates, and consider \"snapping\" a rotation angle to one of these cheap angles. The key idea is that with a global objective, we can efficiently estimate if the increased error from a SNAP can be recovered by modifying other angles in the quantum circuit. We find that the SNAP synthesis protocol gives substantial improvements for both state preparation and time evolution. Finally, we illustrate these improvements with an end-to-end resource analysis for a dynamic structure factor (DSF) calculation for a 1D XXZ chain on 80 qubits. For the largest circuit in the DSF calculations, we show that while local synthesis approaches would require 458k or 118k T gates (depending on the synthesis method), the SNAP protocol achieves the same error with 54k T gates.",
+        "primary_category": "quant-ph",
         "categories": [
-          "hep-ph",
-          "astro-ph.CO"
+          "quant-ph"
         ],
-        "published_at": "2026-07-23T02:11:12Z",
-        "updated_at": "2026-11-24T15:22:10Z",
-        "abstract_url": "https://arxiv.org/abs/2607.20843v2",
-        "pdf_url": "https://arxiv.org/pdf/2607.20843v2",
+        "published_at": "2026-12-04T00:19:36Z",
+        "updated_at": "2026-12-04T00:19:36Z",
+        "abstract_url": "https://arxiv.org/abs/2612.06657v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.06657v1",
         "doi": null,
         "journal_reference": null
       },
       "score": {
-        "semantic_relevance": 0.04442794068405691,
+        "semantic_relevance": 0.013691235490730945,
         "keyword_relevance": 0.0,
         "category_relevance": 0.0,
-        "recency": 0.20504918981481482,
-        "novelty": 0.5,
+        "recency": 0.5017013888888889,
+        "novelty": 1.0,
         "feedback_affinity": 0.5,
-        "final_preselection_score": 0.09049749228930709,
+        "final_preselection_score": 0.15633119485971783,
+        "explanation": "No configured positive profile terms matched."
+      }
+    },
+    {
+      "paper": {
+        "arxiv_id": "2612.02568",
+        "version": 1,
+        "title": "The Magnetic Weak Gravity Conjecture from the Gravitational Path Integral",
+        "authors": [
+          "Aidan Herderschee",
+          "Grant N. Remmen"
+        ],
+        "abstract": "We derive the magnetic Weak Gravity Conjecture (WGC) in four-dimensional Einstein-Maxwell theory from a positivity constraint on the finite-region gravitational path integral (GPI). This constraint follows if the GPI computes ensemble moments of positive semidefinite observables, such as state norms. Alternatively, the same constraint follows from requiring two particular states prepared by the GPI to have positive norm. At weak coupling, we construct boundary conditions for which pure Einstein-Maxwell theory violates this constraint by an exponentially large factor. We show that avoiding this violation requires Einstein-Maxwell theory to break down at a scale of order $e M_{\\rm Pl}$ or below. Magnetic monopoles restore positivity only if they obey the magnetic WGC with unit charge.",
+        "primary_category": "hep-th",
+        "categories": [
+          "hep-th",
+          "gr-qc",
+          "hep-ph"
+        ],
+        "published_at": "2026-12-01T19:00:01Z",
+        "updated_at": "2026-12-01T19:00:01Z",
+        "abstract_url": "https://arxiv.org/abs/2612.02568v1",
+        "pdf_url": "https://arxiv.org/pdf/2612.02568v1",
+        "doi": null,
+        "journal_reference": null
+      },
+      "score": {
+        "semantic_relevance": 0.04186055191196245,
+        "keyword_relevance": 0.0,
+        "category_relevance": 0.0,
+        "recency": 0.2239597800925926,
+        "novelty": 1.0,
+        "feedback_affinity": 0.5,
+        "final_preselection_score": 0.14123322636964236,
         "explanation": "No configured positive profile terms matched."
       }
     }
